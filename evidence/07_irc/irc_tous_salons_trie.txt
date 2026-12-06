@@ -1,0 +1,228 @@
+Dump IRC irc.ufotopia.fr — 2026-12-03, client Python en lecture seule (LIST, MODE, CHATHISTORY LATEST 1000 par salon). Horodatage serveur en UTC (heure FR = UTC+2 en septembre).
+
+CRÉATION #chat 2026-09-02T06:28:01Z
+CRÉATION #cyber 2026-09-02T06:28:09Z
+CRÉATION #gaming 2026-09-02T06:28:27Z
+CRÉATION #general 2026-09-02T06:28:52Z
+CRÉATION #help 2026-09-02T06:24:53Z
+CRÉATION #linux 2026-09-02T06:29:10Z
+CRÉATION #osint 2026-09-02T06:29:16Z
+CRÉATION #private 2026-09-02T06:32:26Z
+CRÉATION #random 2026-09-02T06:20:39Z
+CRÉATION #secret 2026-09-02T06:44:07Z
+CRÉATION #ufo 2026-09-02T06:29:35Z
+CRÉATION #urbex 2026-09-02T06:29:41Z
+LIST #chat 2 :
+LIST #cyber 2 :
+LIST #gaming 2 :
+LIST #general 2 :
+LIST #help 2 :
+LIST #linux 2 :
+LIST #osint 2 :
+LIST #private 0 :
+LIST #random 2 :
+LIST #ufo 2 :
+LIST #urbex 2 :
+MODES #chat +Cnt
+MODES #cyber +Cnt
+MODES #gaming +Cnt
+MODES #general +Cnt
+MODES #help +Cnt
+MODES #linux +Cnt
+MODES #osint +Cnt
+MODES #private +kCnt Th3yAr3Watch1ngUs
+MODES #random +Cnt
+MODES #secret +kCmnst T3llN0on3
+MODES #ufo +Cnt
+MODES #urbex +Cnt
+
+===== #cyber (1 messages)
+2026-11-27T14:29:26Z <usert2kou93> OVNIIIIIIIIIIIIIIIIIIIIIIII
+
+===== #general (11 messages)
+2026-11-24T19:26:47Z <jason_wai> 你抓不到我。
+2026-11-24T19:27:25Z <jason_wai> 小惡魔！
+2026-11-25T20:27:24Z <Chronos> w
+2026-11-25T20:28:14Z <Chronos> +====+
+2026-11-25T20:28:28Z <Chronos> |(::)|
+2026-11-25T20:28:42Z <Chronos> | )( |
+2026-11-25T20:28:51Z <Chronos> |(..)|
+2026-11-25T20:29:00Z <Chronos> +====+
+2026-11-25T20:29:06Z <Chronos> w
+2026-11-25T20:44:47Z <Chronos> TIME ATTACK !!!
+2026-11-30T09:43:12Z <userecygom9> miam les pieds
+
+===== #osint (13 messages)
+2026-11-25T15:52:13Z <userv4jlaag> https://cdn.discordapp.com/attachments/1444624600087400461/1448303519583961302/togif.gif?ex=6b083243&is=6b06e0c3&hm=f2d80f1cd4dc49b5a4e2c9a2f151bba62643052ef773ca1f6bcdbe02190f2221&
+2026-11-25T20:31:36Z <Chronos> ** ^^**
+2026-11-25T20:32:51Z <Chronos> $bbold text$r
+2026-11-25T20:36:02Z <Chronos> 0x02 ah 0x02
+2026-11-25T20:39:42Z <Chronos> this is $b bold text$r
+2026-11-25T20:44:31Z <Chronos>  ben non 
+2026-11-26T14:30:54Z <axelh> e
+2026-11-26T14:30:56Z <axelh> e
+2026-11-26T14:30:58Z <axelh> e
+2026-11-26T14:31:00Z <axelh> e
+2026-11-26T14:31:02Z <axelh> e
+2026-11-26T14:31:04Z <axelh> e
+2026-11-26T14:31:06Z <axelh> e
+
+===== #private (51 messages)
+2026-09-09T21:19:55Z <Cam_Code_90> slt
+2026-09-09T21:20:42Z <Cam_Code_90> t'es la ?
+2026-09-09T21:21:07Z <driftptr> yo! ouaip
+2026-09-09T21:21:22Z <Cam_Code_90> nice =) ca va ?
+2026-09-09T21:22:13Z <driftptr> trkl et toi ?
+2026-09-09T21:30:07Z <Cam_Code_90> ca va, mec j'ai trouvé des repo insane
+2026-09-09T21:30:49Z <driftptr> dsl j'ai été déco
+2026-09-09T21:32:18Z <Cam_Code_90> ah oui c'est ptet la derniere maj que j'ai du faire sur le serveur, j'avais des pb de DB
+2026-09-09T21:32:29Z <driftptr> np
+2026-09-09T21:33:27Z <driftptr> envoie le repo
+2026-09-09T21:34:26Z <Cam_Code_90> https://github.com/darama22/Malware-Research-Hub
+2026-09-09T21:34:52Z <Cam_Code_90> j'ai presque peur de l'utiliser aha ^^'
+2026-09-09T21:34:57Z <driftptr> stylé !
+2026-09-09T21:35:32Z <Cam_Code_90> je l'ai fork au cas ou
+2026-09-09T21:36:28Z <driftptr> au fait t'as trouvé du taff ?
+2026-09-09T21:37:24Z <Cam_Code_90> non c'est la galère pourtant j'ai mis un post sur linked, refait mon CV en mode ATS mais rien...
+2026-09-09T21:37:43Z <Cam_Code_90> J'ai pleins de réactions à mon post mais aucune proposition
+2026-09-09T21:38:03Z <Cam_Code_90> t'as pas des contacts ?
+2026-09-09T21:38:52Z <driftptr> non pas la mais si jamais j'entends des trucs je partage tkt
+2026-09-09T21:39:06Z <Cam_Code_90> thx <3
+2026-09-09T21:40:57Z <Cam_Code_90> au fait
+2026-09-09T21:41:06Z <Cam_Code_90> un CTF ca te chauffe ?
+2026-09-09T21:41:11Z <driftptr> ouai pk pas
+2026-09-09T21:41:17Z <driftptr> faut voir
+2026-09-09T21:41:50Z <Cam_Code_90> rien d'obligatoire c'est juste pour le kiff
+2026-09-09T21:43:28Z <driftptr> wé
+2026-09-09T21:43:34Z <Cam_Code_90> ???
+2026-09-09T21:43:42Z <Cam_Code_90> Y a un truc qui va pas ?
+2026-09-09T21:43:46Z <driftptr> non rien
+2026-09-09T21:43:58Z <Cam_Code_90> ca a pas l'air en tout cas
+2026-09-09T21:47:31Z <driftptr> fait pas semblant tu vis avec maman tu connais la situation
+2026-09-09T21:49:26Z <driftptr> t'es certainement plus proche des problèmes que moi
+2026-09-09T21:49:34Z <Cam_Code_90> ...
+2026-09-09T21:50:17Z <driftptr> la voiture on en parle ?
+2026-09-09T21:51:00Z <Cam_Code_90> bon écoute je te propose qu'on switch de channel pour discuter plus tranquillement
+2026-09-09T21:51:43Z <Cam_Code_90> tu sais du quel je parle
+2026-09-09T21:51:47Z <driftptr> ok
+2026-11-19T10:41:57Z <txrx> rabbit
+2026-11-19T10:42:04Z <txrx> white rabbit
+2026-11-19T10:42:35Z <txrx> hello
+2026-11-21T19:52:53Z <padvu> exit
+2026-11-26T09:16:19Z <Hastur> hello
+2026-11-26T14:22:50Z <axelh> hello
+2026-11-26T14:23:02Z <axelh> ls
+2026-11-26T14:23:06Z <axelh> exigt
+2026-11-26T14:23:08Z <axelh> exit
+2026-11-26T14:28:16Z <axelh> d
+2026-12-01T13:47:35Z <visiteur> #private Th3yAr3Watch1ngUs
+2026-12-01T20:26:09Z <userlag67jq> WHOIS Ell1maCipher
+2026-12-01T20:27:49Z <userlag67jq> whowas Cam_Code_90
+2026-12-02T09:48:04Z <userfxvouvg> /join #secret 3ll1maCipher
+
+===== #secret (104 messages)
+2026-09-09T21:53:38Z <Ell1maCipher> re
+2026-09-09T21:55:36Z <driftptr> ???
+2026-09-09T21:55:45Z <driftptr> c'est qui ?
+2026-09-09T21:55:54Z <driftptr> c'est toi cam ?
+2026-09-09T21:56:03Z <Ell1maCipher> yep
+2026-09-09T21:56:14Z <driftptr> c'est quoi ce pseudo ?
+2026-09-09T21:56:36Z <Ell1maCipher> bon écoute, je pense qu'ici on peut parler plus tranquillement
+2026-09-09T21:57:02Z <driftptr> si tu le dis
+2026-09-09T21:57:38Z <Ell1maCipher> tu sais que ta soeur a emmené sa voiture au garage etc
+2026-09-09T21:57:42Z <driftptr> oui
+2026-09-09T21:58:11Z <Ell1maCipher> à cause de la conso d'essence, usage prématuré etc
+2026-09-09T21:58:39Z <driftptr> j'en ai entendu parler mais c'est pas le problème principal
+2026-09-09T21:59:16Z <Ell1maCipher> tu te souviens l'éclipse du 12 aout ?
+2026-09-09T21:59:55Z <driftptr> ouai apparemment ma mère a faillit allez chez les keufs parce que la caisse était plus la
+2026-09-09T22:00:08Z <driftptr> elle en avait besoin en plus à ce moment la
+2026-09-09T22:00:42Z <driftptr> pour les courses et justement aller à un spot pour voir l'eclipse
+2026-09-09T22:01:12Z <Ell1maCipher> ouai ben c'est moi qui l'avait prise à ce moment la...
+2026-09-09T22:01:24Z <driftptr> ptain 
+2026-09-09T22:01:31Z <driftptr> franchement
+2026-09-09T22:01:56Z <Ell1maCipher> ouai mais j'avais besoin de bouger
+2026-09-09T22:02:20Z <driftptr> ok tu veux un petit souvenir ?
+2026-09-09T22:03:32Z <driftptr> https://1drv.ms/i/c/626C3FF1009CCB7C/IQC6Mlnra69KRZpkU95Wwnp2AWQP6P6vS8cgaBg0Sdjvazc?e=5fDrAe
+2026-09-09T22:04:15Z <Ell1maCipher> ouai je sais mais ca va c'est qu'une fois
+2026-09-09T22:04:28Z <driftptr> après c'est pour toi
+2026-09-09T22:05:05Z <driftptr> je veux pas qu'on se prenne la tete tous les 2
+2026-09-09T22:05:15Z <driftptr> on s'entend bien tout ca tout ca
+2026-09-09T22:05:42Z <driftptr> en tout cas merci pour ton honnêté
+2026-09-09T22:06:16Z <driftptr> t'as confiance en ton irc parce que si quelqu'un tombe la dessus ct'es dans la merde
+2026-09-09T22:06:24Z <Ell1maCipher> tkt c'est secure
+2026-09-09T22:06:42Z <Ell1maCipher> bon tant mieux
+2026-09-09T22:07:01Z <Ell1maCipher> mais vraiment ca reste entre nous
+2026-09-09T22:07:10Z <driftptr> np
+2026-09-09T22:09:26Z <Ell1maCipher> thx
+2026-09-09T22:09:27Z <Ell1maCipher> bon
+2026-09-09T22:09:38Z <Ell1maCipher> tu te souviens du haunted hotel
+2026-09-09T22:09:52Z <driftptr> ah ouai l'urbex
+2026-09-09T22:10:31Z <Ell1maCipher> yes la ou j'ai taggé mon invader, ca se voit sur les photos référencées maintenant
+2026-09-09T22:10:39Z <driftptr> aha 
+2026-09-09T22:10:42Z <Ell1maCipher> et
+2026-09-09T22:10:45Z <driftptr> et ?
+2026-09-09T22:11:15Z <Ell1maCipher> qqugltfnewk5mmetrmjnsugoeh5ycsphly6jrblpg6exkivcesyovgid.onion
+2026-09-09T22:11:24Z <driftptr> wot ?
+2026-09-09T22:11:36Z <driftptr> attends
+2026-09-09T22:11:50Z <driftptr> c'est toi ?
+2026-09-09T22:12:04Z <driftptr> t'y es retourné ?
+2026-09-09T22:12:07Z <Ell1maCipher> yep
+2026-09-09T22:12:18Z <driftptr> excellent !
+2026-09-09T22:12:53Z <driftptr> j'imagine que t'y est allé en bus 🤔
+2026-09-09T22:12:59Z <Ell1maCipher> pas vraiment
+2026-09-09T22:13:11Z <driftptr> vazy annonce
+2026-09-09T22:13:46Z <Ell1maCipher> tu sais très bien
+2026-09-09T22:13:56Z <driftptr> sérieux ?
+2026-09-09T22:14:11Z <driftptr> ma mère va serrer
+2026-09-09T22:14:40Z <driftptr> t'es au courant tu joues avec ton logement la
+2026-09-09T22:15:04Z <Ell1maCipher> écoute promis c'est les 2 seules et unique fois
+2026-09-09T22:15:14Z <driftptr> alors c'était pour ca le poste insta
+2026-09-09T22:15:16Z <driftptr> okk
+2026-09-09T22:15:31Z <Ell1maCipher> après ici c'est rose tout les jours
+2026-09-09T22:16:35Z <Ell1maCipher> entre les médocs et la nightwlaker
+2026-09-09T22:16:42Z <Ell1maCipher> le taff que j'ai pas
+2026-09-09T22:17:22Z <driftptr> ouai j'ai vu que son traitement était hardcore
+2026-09-09T22:17:30Z <driftptr> en vrai c'est pas grave
+2026-09-09T22:17:52Z <driftptr> je garde ca pour moi
+2026-09-09T22:18:12Z <driftptr> fait juste gaffe 
+2026-09-09T22:18:34Z <Ell1maCipher> merci ca fait plaiz
+2026-09-09T22:18:38Z <driftptr> au fait
+2026-09-09T22:18:46Z <driftptr> c'est quoi ce blaze ?
+2026-09-09T22:18:50Z <Ell1maCipher> ah oui
+2026-09-09T22:19:06Z <Ell1maCipher> tant qu'a faire
+2026-09-09T22:19:12Z <Ell1maCipher> je vais te le dire
+2026-09-09T22:19:15Z <driftptr> omg
+2026-09-09T22:19:21Z <Ell1maCipher> tkt rien de fou
+2026-09-09T22:19:34Z <driftptr> jsp après ce que tu m'annonce
+2026-09-09T22:20:18Z <Ell1maCipher> en vrai c'est ma darkside identity
+2026-09-09T22:20:24Z <driftptr> attend attend
+2026-09-09T22:20:41Z <driftptr> c'est pas le mec qui essayait de te pwn ?
+2026-09-09T22:20:48Z <Ell1maCipher> si
+2026-09-09T22:20:58Z <driftptr> alors c'est toi les 2
+2026-09-09T22:21:27Z <Ell1maCipher> ouai en fait comme j'entretien un profil clean avec mes photos ca m'empeche de faire ce que je veux
+2026-09-09T22:22:04Z <Ell1maCipher> alors j'ai fait 1, 2 plusieurs profils avec mon autre compte 
+2026-09-09T22:22:48Z <Ell1maCipher> et fait comme si il essayait de hacker mon compte clean
+2026-09-09T22:23:18Z <Ell1maCipher> j'ai pas envie que la NSA, DGSE ou ces trucs la viennent fouiner dans mes affaires
+2026-09-09T22:23:27Z <driftptr> pk ca m'étonnes pas
+2026-09-09T22:24:08Z <Ell1maCipher> en fait ca m'a meme donné du credit que j'arrive a conserver et parer les tentatives d'attaque sur mon compte
+2026-09-09T22:24:13Z <Ell1maCipher> au taff
+2026-09-09T22:24:17Z <Ell1maCipher> sur les reseaux etc
+2026-09-09T22:24:46Z <Ell1maCipher> on est surveillé de partout t'imagine meme pas
+2026-09-09T22:25:09Z <driftptr> c'est raccord avec toi même c'est vrai
+2026-09-09T22:25:28Z <Ell1maCipher> bon
+2026-09-09T22:25:30Z <driftptr> bon
+2026-09-09T22:25:51Z <Ell1maCipher> dernier message mais beaucoup plus subtil
+2026-09-09T22:26:11Z <Ell1maCipher> tu sais j'ai un pastebin
+2026-09-09T22:26:16Z <driftptr> yes
+2026-09-09T22:26:35Z <Ell1maCipher> regarde bien la video que je t'ai envoyé
+2026-09-09T22:26:57Z <Ell1maCipher> il y a un message vraiment bien caché
+2026-09-09T22:27:07Z <Ell1maCipher> mais ca je te laisse le découvrir
+2026-09-09T22:27:29Z <driftptr> t'es cinglé 🥲
+2026-09-09T22:27:46Z <Ell1maCipher> ouai mais c'est pour ca que tu m'aimes bien
+2026-09-09T22:27:54Z <driftptr> aaaaaaaaaaaaaaah
+2026-09-09T22:28:03Z <driftptr> tu me connais bien aha
+2026-09-09T22:28:23Z <driftptr> allez sur ces belles paroles il se fait tard
+2026-09-09T22:28:44Z <driftptr> en vrai merci pour ton honnete
+2026-09-09T22:28:50Z <driftptr> good night
+2026-09-09T22:29:02Z <Ell1maCipher> good night !
+

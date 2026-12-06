@@ -1,0 +1,47 @@
+Source : https://www.doyoubuzz.com/picard-charles (récupéré le 2026-12-02)
+ 
+Votre navigateur est obsolète !
+Pour une expériencenet et une sécurité optimale, mettez à jour votre navigateur. 
+Mettre à jour maintenant
+×
+Charles
+Picard
+Développeur logiciel
+chrlspicard@proton.me
+67000 Strasbourg
+France
+ CV réalisé sur DoYouBuzz
+ Stage - Développement logiciel, Sogeti
+ Stage - Développement logiciel
+Sogeti
+ Janvier 2026
+Rédaction d’un guide utilisateur pour un outil logiciel interne
+Participation aux tests logiciels : rédaction et exécution de cas de test
+ Epitech
+ Epitech
+ Septembre 2024
+ à février 2026
+Projets pédagogiques: serveur HTTP (C++), modules dynamiques, shell, algorithmes
+ C, C++, Python, Bash
+ Technologies
+ C
+ Intermédiaire
+ C++
+ Bon niveau
+ Python
+ Bon niveau
+ Bash
+ Bon niveau
+ Linux
+ Bon niveau
+ Git
+ Bon niveau
+ Docker
+ Bon niveau
+ Français, Anglais
+ Français
+Langue maternelle
+ Anglais
+B1
+ CV créé sur 
+ Télécharger

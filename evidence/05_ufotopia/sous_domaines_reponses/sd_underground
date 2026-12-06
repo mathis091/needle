@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>UFOTOPIA // SIGNAL DETECTED</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #050505;
+        color: #b7ffb7;
+        font-family: "Courier New", monospace;
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    body::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+            repeating-linear-gradient(
+                0deg,
+                rgba(0,255,0,0.03),
+                rgba(0,255,0,0.03) 1px,
+                transparent 1px,
+                transparent 3px
+            );
+        pointer-events: none;
+    }
+
+    .terminal {
+        width: 90%;
+        max-width: 850px;
+        border: 1px solid #1f6b1f;
+        padding: 40px;
+        background: rgba(0, 20, 0, 0.35);
+        box-shadow: 0 0 40px rgba(0,255,0,0.08);
+    }
+
+    .logo {
+        color: #ffffff;
+        font-size: clamp(28px, 5vw, 55px);
+        letter-spacing: 12px;
+        margin-bottom: 30px;
+        text-shadow: 0 0 10px #00ff00;
+    }
+
+    .status {
+        color: #ff4444;
+        margin-bottom: 25px;
+    }
+
+    p {
+        line-height: 1.8;
+        margin-bottom: 12px;
+    }
+
+    .data {
+        color: #777;
+        margin-top: 30px;
+        font-size: 13px;
+    }
+
+    .cursor {
+        display: inline-block;
+        width: 10px;
+        height: 18px;
+        background: #00ff00;
+        animation: blink 1s infinite;
+        vertical-align: middle;
+    }
+
+    @keyframes blink {
+        50% {
+            opacity: 0;
+        }
+    }
+
+    .host {
+        color: #00ffff;
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="terminal">
+
+<div class="logo">UFOTOPIA</div>
+
+<div class="status">
+[ UNREGISTERED NODE DETECTED ]
+</div>
+
+<p>
+Connexion établie avec le réseau distribué.
+</p>
+
+<p>
+Ce point d'accès ne figure dans aucune documentation publique.
+</p>
+
+<p>
+Identifiant du noeud :
+<span class="host" id="hostname"></span>
+</p>
+
+<p>
+Statut : ARCHIVE INACCESSIBLE
+</p>
+
+<p>
+La transmission a été enregistrée.
+</p>
+
+<div class="data">
+
+────────────────────────────────────<br>
+
+NODE STATUS: UNKNOWN<br>
+NETWORK: UFOTOPIA<br>
+CLASSIFICATION: UNDISCLOSED<br>
+TRACE: DISABLED<br>
+
+<br>
+
+> waiting for signal<span class="cursor"></span>
+
+</div>
+
+</div>
+
+<script>
+document.getElementById("hostname").textContent = window.location.hostname;
+</script>
+
+</body>
+</html>

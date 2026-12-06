@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6" generator="openstreetmap-cgimap 2.1.1 (1300204 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <modify>
+  <node id="9236332049" visible="true" version="8" changeset="187491221" timestamp="2026-08-15T14:21:10Z" user="apicard1" uid="24243936" lat="48.5831499" lon="7.7545280">
+   <tag k="check_date" v="2025-10-29"/>
+   <tag k="contact:city" v="Strasbourg"/>
+   <tag k="contact:housenumber" v="5"/>
+   <tag k="contact:postcode" v="67000"/>
+   <tag k="contact:street" v="Place Saint-Étienne"/>
+   <tag k="image" v="https://api.panoramax.xyz/en/index?focus=pic&amp;map=19/48.5830785/7.7545372&amp;pic=1e282f58-2b49-476d-9a41-f15fa363564e&amp;seq=926462ed-38f2-4e11-95d7-f4092699cef6&amp;speed=250&amp;users=default&amp;xyz=351.80/-5.53/35"/>
+   <tag k="name" v="Librairie Farfafouilles"/>
+   <tag k="opening_hours" v="Tu-Sa 10:30-13:00,14:00-18:30"/>
+   <tag k="phone" v="+33 3 88 36 30 88"/>
+   <tag k="ref:FR:SIRET" v="51196005600014"/>
+   <tag k="shop" v="books"/>
+   <tag k="website" v="https://farfafouilles.canalblog.com/"/>
+  </node>
+ </modify>
+</osmChange>

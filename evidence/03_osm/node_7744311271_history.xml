@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1300199 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="7744311271" visible="true" version="1" changeset="88464482" timestamp="2020-07-24T14:56:16Z" user="breversa" uid="100598" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="éthiopienne"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="website" v="http://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="2" changeset="88464600" timestamp="2020-07-24T14:58:43Z" user="breversa" uid="100598" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="éthiopienne"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="opening_hours:covid19" v="same"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="website" v="http://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="3" changeset="99705794" timestamp="2021-02-22T02:08:57Z" user="0815jh007" uid="697257" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="cuisine" v="éthiopienne"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="opening_hours:covid19" v="same"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="4" changeset="99862876" timestamp="2021-02-24T03:21:14Z" user="SomeoneElse_Revert" uid="1778799" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="éthiopienne"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="opening_hours:covid19" v="same"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="website" v="http://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="5" changeset="129706084" timestamp="2022-12-04T14:08:31Z" user="rouelibre1" uid="10901304" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="éthiopienne"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="opening_hours:covid19" v="same"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="website" v="http://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="6" changeset="130640229" timestamp="2022-12-29T11:23:37Z" user="rouelibre1" uid="10901304" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="éthiopienne"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="opening_hours:covid19" v="same"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="website" v="http://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="7" changeset="130756230" timestamp="2023-01-01T16:52:38Z" user="Kristjan ESPERANTO" uid="77904" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="cuisine" v="éthiopienne"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="opening_hours:covid19" v="same"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="8" changeset="139645503" timestamp="2023-08-09T07:56:49Z" user="Mateusz Konieczny - bot account" uid="3199858" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="cuisine" v="éthiopienne"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="9" changeset="142269249" timestamp="2023-10-07T13:25:25Z" user="Oim" uid="641084" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="cuisine" v="éthiopienne"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="outdoor_seating" v="no"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="10" changeset="158260721" timestamp="2024-10-23T15:55:20Z" user="Claudius Henrichs" uid="18069" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="cuisine" v="ethiopian"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="outdoor_seating" v="no"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="11" changeset="167796251" timestamp="2025-06-18T19:03:53Z" user="karr4s" uid="14668744" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="cuisine" v="ethiopian"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="outdoor_seating" v="no"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="ref:FR:SIRET" v="88085511900017"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+ <node id="7744311271" visible="true" version="12" changeset="186081863" timestamp="2026-07-20T20:28:19Z" user="apicard1" uid="24243936" lat="48.5694126" lon="7.7536547">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="74"/>
+  <tag k="addr:postcode" v="67100"/>
+  <tag k="addr:street" v="Avenue de Colmar"/>
+  <tag k="air_conditioning" v="no"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Lalibelastrasbourg/"/>
+  <tag k="cuisine" v="ethiopian"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="level" v="0"/>
+  <tag k="name" v="Lalibela"/>
+  <tag k="opening_hours" v="Mo-Sa 11:30-14:30,18:00-23:00; Su 11:00-15:00,18:00-23:00"/>
+  <tag k="outdoor_seating" v="no"/>
+  <tag k="phone" v="+33 3 88 45 49 07"/>
+  <tag k="ref:FR:SIRET" v="88085511900017"/>
+  <tag k="start_date" v="2020-02-29"/>
+  <tag k="website" v="https://restaurant-lalibela-strasbourg.fr/fr"/>
+  <tag k="wheelchair" v="no"/>
+ </node>
+</osm>

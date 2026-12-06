@@ -1,0 +1,2301 @@
+{
+ "account": {
+  "id": "116923749451920216",
+  "username": "charles_pi",
+  "acct": "charles_pi",
+  "display_name": "charlespicard",
+  "locked": false,
+  "bot": false,
+  "discoverable": true,
+  "indexable": true,
+  "group": false,
+  "created_at": "2026-07-15T00:00:00.000Z",
+  "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+  "url": "https://mastodon.social/@charles_pi",
+  "uri": "https://mastodon.social/ap/users/116923749451920216",
+  "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+  "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+  "avatar_description": "",
+  "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+  "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+  "header_description": "",
+  "followers_count": 9,
+  "following_count": 12,
+  "statuses_count": 12,
+  "last_status_at": "2026-09-01",
+  "hide_collections": null,
+  "show_media": true,
+  "show_media_replies": true,
+  "show_featured": true,
+  "noindex": false,
+  "feature_approval": {
+   "automatic": [
+    "public"
+   ],
+   "manual": [],
+   "current_user": "denied"
+  },
+  "emojis": [],
+  "roles": [],
+  "fields": [
+   {
+    "name": "doyoubuzz",
+    "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+    "verified_at": null
+   }
+  ]
+ },
+ "statuses": [
+  {
+   "id": "117196393207230037",
+   "created_at": "2026-09-01T15:04:02.841Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/117196393207230037",
+   "url": "https://mastodon.social/@charles_pi/117196393207230037",
+   "replies_count": 0,
+   "reblogs_count": 0,
+   "favourites_count": 2,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "117194610538467015",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/117/194/610/538/467/015/original/23fbc5e9e6fdea8a.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/117/194/610/538/467/015/small/23fbc5e9e6fdea8a.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 1024,
+       "height": 876,
+       "size": "1024x876",
+       "aspect": 1.1689497716894977
+      },
+      "small": {
+       "width": 519,
+       "height": 444,
+       "size": "519x444",
+       "aspect": 1.1689189189189189
+      },
+      "focus": {
+       "x": 0.59,
+       "y": 0.23
+      }
+     },
+     "description": "CTF",
+     "blurhash": "UOJkZbxV%hxv_NtRIURjIUM{ogxu9FxuRjf,"
+    }
+   ],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "117099702234004350",
+   "created_at": "2026-08-15T13:14:15.671Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/117099702234004350",
+   "url": "https://mastodon.social/@charles_pi/117099702234004350",
+   "replies_count": 2,
+   "reblogs_count": 0,
+   "favourites_count": 1,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "117099190255467912",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/117/099/190/255/467/912/original/7fd81957717eda07.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/117/099/190/255/467/912/small/7fd81957717eda07.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 1195,
+       "height": 816,
+       "size": "1195x816",
+       "aspect": 1.4644607843137254
+      },
+      "small": {
+       "width": 581,
+       "height": 397,
+       "size": "581x397",
+       "aspect": 1.4634760705289673
+      },
+      "focus": {
+       "x": 0.0,
+       "y": 0.0
+      }
+     },
+     "description": "assiette kebab",
+     "blurhash": "UDIgfj.9lCgR%$Mx-;%Lb^R4-PNE?ut5x^NI"
+    }
+   ],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "117081512128367517",
+   "created_at": "2026-08-12T08:08:16.687Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/117081512128367517",
+   "url": "https://mastodon.social/@charles_pi/117081512128367517",
+   "replies_count": 0,
+   "reblogs_count": 0,
+   "favourites_count": 0,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p>présentation ce matin. on avance.</p>",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "117081508172124735",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/117/081/508/172/124/735/original/7b457ee6c9c7fe22.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/117/081/508/172/124/735/small/7b457ee6c9c7fe22.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 827,
+       "height": 768,
+       "size": "827x768",
+       "aspect": 1.0768229166666667
+      },
+      "small": {
+       "width": 498,
+       "height": 462,
+       "size": "498x462",
+       "aspect": 1.077922077922078
+      },
+      "focus": {
+       "x": 0.0,
+       "y": 0.0
+      }
+     },
+     "description": "présentation",
+     "blurhash": "UJG[QJ~A-U-o_2NGS1R*D*kDoyofrq%2xaxt"
+    }
+   ],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "117031015945703286",
+   "created_at": "2026-08-03T10:06:26.088Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/117031015945703286",
+   "url": "https://mastodon.social/@charles_pi/117031015945703286",
+   "replies_count": 0,
+   "reblogs_count": 0,
+   "favourites_count": 0,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p>vélo enfin récupéré. maintenant petit aller retour de midi.</p>",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "117030840007684316",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/117/030/840/007/684/316/original/76351fb1b8725bab.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/117/030/840/007/684/316/small/76351fb1b8725bab.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 1001,
+       "height": 574,
+       "size": "1001x574",
+       "aspect": 1.7439024390243902
+      },
+      "small": {
+       "width": 633,
+       "height": 363,
+       "size": "633x363",
+       "aspect": 1.743801652892562
+      },
+      "focus": {
+       "x": 0.0,
+       "y": 0.0
+      }
+     },
+     "description": "parking",
+     "blurhash": "UrJuWHogV@j]cbazoLfltSofkCj[IUWBozay"
+    }
+   ],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "117009544172855870",
+   "created_at": "2026-07-30T15:05:52.835Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/117009544172855870",
+   "url": "https://mastodon.social/@charles_pi/117009544172855870",
+   "replies_count": 0,
+   "reblogs_count": 0,
+   "favourites_count": 1,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p>avec l&#39;équipe au bureau.</p>",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "117009521782118538",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/117/009/521/782/118/538/original/918dc7946dbf778b.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/117/009/521/782/118/538/small/918dc7946dbf778b.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 896,
+       "height": 1049,
+       "size": "896x1049",
+       "aspect": 0.8541468064823642
+      },
+      "small": {
+       "width": 443,
+       "height": 519,
+       "size": "443x519",
+       "aspect": 0.8535645472061657
+      },
+      "focus": {
+       "x": 0.58,
+       "y": 0.1
+      }
+     },
+     "description": "au bureau",
+     "blurhash": "UJF=,RIu%Nx]~VR-M{WBaxITRiRiaO-ooykC"
+    }
+   ],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "116997308360375185",
+   "created_at": "2026-07-28T11:14:09.160Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/116997308360375185",
+   "url": "https://mastodon.social/@charles_pi/116997308360375185",
+   "replies_count": 0,
+   "reblogs_count": 0,
+   "favourites_count": 0,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p><a href=\"https://on.soundcloud.com/4czg4FbV1gFJnM4Dqf\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">on.soundcloud.com/4czg4FbV1gFJ</span><span class=\"invisible\">nM4Dqf</span></a></p>",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": {
+    "url": "https://on.soundcloud.com/4czg4FbV1gFJnM4Dqf",
+    "title": "Stive Morgan - Electronic Feelings",
+    "description": "Stive Morgan\nwww.facebook.com/stive.morgan.94?pnref=lhc.friends\nwww.youtube.com/user/StiveMorgan",
+    "language": "en",
+    "type": "video",
+    "author_name": "",
+    "author_url": "",
+    "provider_name": "SoundCloud",
+    "provider_url": "",
+    "html": "<iframe src=\"https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2Fsoundcloud%253Atracks%253A524413110&amp;auto_play=false&amp;show_artwork=true&amp;visual=true&amp;origin=twitter\" width=\"435\" height=\"400\" allowfullscreen=\"allowfullscreen\" scrolling=\"no\" frameborder=\"0\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms\"></iframe>",
+    "width": 435,
+    "height": 400,
+    "image": null,
+    "image_description": "",
+    "embed_url": "",
+    "blurhash": "UZKU+mIo_N%g%Mogofaet7RiM{j]%gozRjWB",
+    "published_at": null,
+    "authors": []
+   },
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "116996933505351428",
+   "created_at": "2026-07-28T09:38:49.320Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/116996933505351428",
+   "url": "https://mastodon.social/@charles_pi/116996933505351428",
+   "replies_count": 0,
+   "reblogs_count": 0,
+   "favourites_count": 0,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p>le rush ce matin. vélo à plat sur la route, heureusement pas loin des bureaux</p>",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "116996888747953187",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/116/996/888/747/953/187/original/8af82a1d0131adb6.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/116/996/888/747/953/187/small/8af82a1d0131adb6.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 733,
+       "height": 412,
+       "size": "733x412",
+       "aspect": 1.779126213592233
+      },
+      "small": {
+       "width": 640,
+       "height": 360,
+       "size": "640x360",
+       "aspect": 1.7777777777777777
+      },
+      "focus": {
+       "x": 0.0,
+       "y": 0.0
+      }
+     },
+     "description": "sur la piste cyclable",
+     "blurhash": "UXGu]+-?M_RiyZx^n#Rj.9t8oct8kEazaxt7"
+    },
+    {
+     "id": "116996889149027111",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/116/996/889/149/027/111/original/f61a9fe0cf28074a.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/116/996/889/149/027/111/small/f61a9fe0cf28074a.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 733,
+       "height": 412,
+       "size": "733x412",
+       "aspect": 1.779126213592233
+      },
+      "small": {
+       "width": 640,
+       "height": 360,
+       "size": "640x360",
+       "aspect": 1.7777777777777777
+      },
+      "focus": {
+       "x": 0.51,
+       "y": -0.47
+      }
+     },
+     "description": "vélo à plat",
+     "blurhash": "U9FFZs8|bwR%.9Ina*NG?1RixtWBJORRoej="
+    },
+    {
+     "id": "116996889437018500",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/116/996/889/437/018/500/original/0a89dac1753acebe.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/116/996/889/437/018/500/small/0a89dac1753acebe.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 712,
+       "height": 920,
+       "size": "712x920",
+       "aspect": 0.7739130434782608
+      },
+      "small": {
+       "width": 422,
+       "height": 545,
+       "size": "422x545",
+       "aspect": 0.7743119266055046
+      },
+      "focus": {
+       "x": 0.0,
+       "y": 0.0
+      }
+     },
+     "description": "arrivé",
+     "blurhash": "UbIX{yTID,RPyZVYIpxtM{Rj-TT0%LNHV@WB"
+    }
+   ],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "116993888437117399",
+   "created_at": "2026-07-27T20:44:25.265Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/116993888437117399",
+   "url": "https://mastodon.social/@charles_pi/116993888437117399",
+   "replies_count": 0,
+   "reblogs_count": 0,
+   "favourites_count": 0,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p><a href=\"https://soundcloud.com/fldng/the-void?si=a67471cd41464cba8a041a1154da48e3&amp;utm_source=clipboard&amp;utm_medium=text&amp;utm_campaign=social_sharing\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">soundcloud.com/fldng/the-void?</span><span class=\"invisible\">si=a67471cd41464cba8a041a1154da48e3&amp;utm_source=clipboard&amp;utm_medium=text&amp;utm_campaign=social_sharing</span></a></p>",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": {
+    "url": "https://soundcloud.com/fldng/the-void?si=a67471cd41464cba8a041a1154da48e3&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
+    "title": "The Void",
+    "description": "new account. new name. a rebirth.",
+    "language": "en",
+    "type": "video",
+    "author_name": "",
+    "author_url": "",
+    "provider_name": "SoundCloud",
+    "provider_url": "",
+    "html": "<iframe src=\"https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2Fsoundcloud%253Atracks%253A2369036207&amp;auto_play=false&amp;show_artwork=true&amp;visual=true&amp;origin=twitter\" width=\"435\" height=\"400\" allowfullscreen=\"allowfullscreen\" scrolling=\"no\" frameborder=\"0\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms\"></iframe>",
+    "width": 435,
+    "height": 400,
+    "image": null,
+    "image_description": "",
+    "embed_url": "",
+    "blurhash": "UDIEkI%M01?b%#?aIU-p.8MxIUM|%Lt7RPof",
+    "published_at": null,
+    "authors": []
+   },
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "116959512054542229",
+   "created_at": "2026-07-21T19:02:03.295Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/116959512054542229",
+   "url": "https://mastodon.social/@charles_pi/116959512054542229",
+   "replies_count": 0,
+   "reblogs_count": 0,
+   "favourites_count": 0,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p>ce matin je révisais les process qu&#39;ils m&#39;ont montré hier. finalement la journée s&#39;est bien passée.</p>",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "116959509855142406",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/116/959/509/855/142/406/original/ba3c7db636eb051b.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/116/959/509/855/142/406/small/ba3c7db636eb051b.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 882,
+       "height": 889,
+       "size": "882x889",
+       "aspect": 0.9921259842519685
+      },
+      "small": {
+       "width": 478,
+       "height": 482,
+       "size": "478x482",
+       "aspect": 0.991701244813278
+      },
+      "focus": {
+       "x": 0.39,
+       "y": -0.74
+      }
+     },
+     "description": "café sur le balcon",
+     "blurhash": "USIg}?R4IU%M~WMxbbx[%#IUMxx]k9jZofof"
+    }
+   ],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "116947800611694192",
+   "created_at": "2026-07-19T17:23:40.863Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/116947800611694192",
+   "url": "https://mastodon.social/@charles_pi/116947800611694192",
+   "replies_count": 1,
+   "reblogs_count": 0,
+   "favourites_count": 1,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p>carbonara maison. prêt à commencer demain.<br /><a href=\"https://mastodon.social/tags/internship\" class=\"mention hashtag\" rel=\"tag\">#<span>internship</span></a></p>",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "116947786927474392",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/116/947/786/927/474/392/original/2d0d72ab6883ee01.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/116/947/786/927/474/392/small/2d0d72ab6883ee01.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 1009,
+       "height": 768,
+       "size": "1009x768",
+       "aspect": 1.3138020833333333
+      },
+      "small": {
+       "width": 550,
+       "height": 419,
+       "size": "550x419",
+       "aspect": 1.3126491646778042
+      },
+      "focus": {
+       "x": -0.11,
+       "y": -0.61
+      }
+     },
+     "description": "Pâtes carbonara",
+     "blurhash": "U9Gb3P_4%$tSE+.8t8?bVXi^X9D*?bI:VrD%"
+    }
+   ],
+   "mentions": [],
+   "tags": [
+    {
+     "name": "internship",
+     "url": "https://mastodon.social/tags/internship"
+    }
+   ],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "116940689887416766",
+   "created_at": "2026-07-18T11:15:19.824Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/116940689887416766",
+   "url": "https://mastodon.social/@charles_pi/116940689887416766",
+   "replies_count": 0,
+   "reblogs_count": 0,
+   "favourites_count": 0,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p>( ˘▽˘)っ♨</p>",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "116940684900995266",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/116/940/684/900/995/266/original/1739f357857cb8bc.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/116/940/684/900/995/266/small/1739f357857cb8bc.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 925,
+       "height": 632,
+       "size": "925x632",
+       "aspect": 1.4636075949367089
+      },
+      "small": {
+       "width": 581,
+       "height": 397,
+       "size": "581x397",
+       "aspect": 1.4634760705289673
+      },
+      "focus": {
+       "x": 0.2,
+       "y": -0.54
+      }
+     },
+     "description": "café",
+     "blurhash": "UaHxNMIpMwD+~VNHIUNH-;WBIot6bcRjayxZ"
+    }
+   ],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "116937084408095540",
+   "created_at": "2026-07-17T19:58:24.588Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/ap/users/116923749451920216/statuses/116937084408095540",
+   "url": "https://mastodon.social/@charles_pi/116937084408095540",
+   "replies_count": 1,
+   "reblogs_count": 0,
+   "favourites_count": 2,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p>pas mal de stands au career meeting Epitech aujourd&#39;hui ! content d&#39;avoir trouvé un stage pour cet été !</p>",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "116923749451920216",
+    "username": "charles_pi",
+    "acct": "charles_pi",
+    "display_name": "charlespicard",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2026-07-15T00:00:00.000Z",
+    "note": "<p>Dev &amp; étudiant 🙂‍↕️</p>",
+    "url": "https://mastodon.social/@charles_pi",
+    "uri": "https://mastodon.social/ap/users/116923749451920216",
+    "avatar": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/116/923/749/451/920/216/original/e07cc7055622b16b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_static": "https://files.mastodon.social/accounts/headers/116/923/749/451/920/216/original/1dd3f9ef34b4fc75.webp",
+    "header_description": "",
+    "followers_count": 9,
+    "following_count": 12,
+    "statuses_count": 12,
+    "last_status_at": "2026-09-01",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+     {
+      "name": "doyoubuzz",
+      "value": "<a href=\"https://www.doyoubuzz.com/picard-charles\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">doyoubuzz.com/picard-charles</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "116937020026702140",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/116/937/020/026/702/140/original/e93dc5e3796e6a1d.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/116/937/020/026/702/140/small/e93dc5e3796e6a1d.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 1024,
+       "height": 876,
+       "size": "1024x876",
+       "aspect": 1.1689497716894977
+      },
+      "small": {
+       "width": 519,
+       "height": 444,
+       "size": "519x444",
+       "aspect": 1.1689189189189189
+      },
+      "focus": {
+       "x": 0.44,
+       "y": -0.36
+      }
+     },
+     "description": "moi au career meeting epitech",
+     "blurhash": "UGFO_mIq%MIT~pjDW=ofE1IpxZazITtQRPxu"
+    }
+   ],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  }
+ ],
+ "followers": [
+  {
+   "id": "117717083428213033",
+   "username": "marymcaly23",
+   "acct": "marymcaly23",
+   "display_name": "",
+   "locked": false,
+   "bot": false,
+   "discoverable": null,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-12-02T00:00:00.000Z",
+   "note": "",
+   "url": "https://mastodon.social/@marymcaly23",
+   "uri": "https://mastodon.social/ap/users/117717083428213033",
+   "avatar": "https://files.mastodon.social/accounts/avatars/117/717/083/428/213/033/original/8bdb839c1e350434.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/117/717/083/428/213/033/original/8bdb839c1e350434.png",
+   "avatar_description": "",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 1,
+   "following_count": 8,
+   "statuses_count": 4,
+   "last_status_at": "2026-12-02",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "117717193742937376",
+   "username": "tatianapicard",
+   "acct": "tatianapicard",
+   "display_name": "Tatiana Picard",
+   "locked": false,
+   "bot": false,
+   "discoverable": null,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-12-02T00:00:00.000Z",
+   "note": "<p>🎨 Étudiante en art, passionnée par la créativité et l’expression artistique. ❤️ Et surtout, une fille qui aime sa maman Annabelle plus que tout !</p>",
+   "url": "https://mastodon.social/@tatianapicard",
+   "uri": "https://mastodon.social/ap/users/117717193742937376",
+   "avatar": "https://files.mastodon.social/accounts/avatars/117/717/193/742/937/376/original/2f0b942c546a7e78.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/117/717/193/742/937/376/original/2f0b942c546a7e78.png",
+   "avatar_description": "Etudiante en droit",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 1,
+   "following_count": 10,
+   "statuses_count": 2,
+   "last_status_at": "2026-12-02",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "117626889276046983",
+   "username": "asta56",
+   "acct": "asta56",
+   "display_name": "",
+   "locked": false,
+   "bot": false,
+   "discoverable": null,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-11-16T00:00:00.000Z",
+   "note": "",
+   "url": "https://mastodon.social/@asta56",
+   "uri": "https://mastodon.social/ap/users/117626889276046983",
+   "avatar": "https://mastodon.social/avatars/original/missing.png",
+   "avatar_static": "https://mastodon.social/avatars/original/missing.png",
+   "avatar_description": "",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 0,
+   "following_count": 5,
+   "statuses_count": 0,
+   "last_status_at": "2026-11-24",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "117665209038927077",
+   "username": "rpicard5",
+   "acct": "rpicard5",
+   "display_name": "rpicard5",
+   "locked": false,
+   "bot": false,
+   "discoverable": null,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-11-23T00:00:00.000Z",
+   "note": "",
+   "url": "https://mastodon.social/@rpicard5",
+   "uri": "https://mastodon.social/ap/users/117665209038927077",
+   "avatar": "https://files.mastodon.social/accounts/avatars/117/665/209/038/927/077/original/5f49f5dc001620a0.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/117/665/209/038/927/077/original/5f49f5dc001620a0.png",
+   "avatar_description": "",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 2,
+   "following_count": 6,
+   "statuses_count": 5,
+   "last_status_at": "2026-11-23",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "117129480238132363",
+   "username": "facesfeed",
+   "acct": "facesfeed",
+   "display_name": "",
+   "locked": false,
+   "bot": false,
+   "discoverable": null,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-08-20T00:00:00.000Z",
+   "note": "<p>Find your interests. Follow their story — news, videos and events in one place.</p>",
+   "url": "https://mastodon.social/@facesfeed",
+   "uri": "https://mastodon.social/ap/users/117129480238132363",
+   "avatar": "https://files.mastodon.social/accounts/avatars/117/129/480/238/132/363/original/899dcfe83fb08d9e.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/117/129/480/238/132/363/original/899dcfe83fb08d9e.png",
+   "avatar_description": "Find your interests. Follow their story — news, videos and events in one place.\r\n",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 8,
+   "following_count": 40,
+   "statuses_count": 535,
+   "last_status_at": "2026-12-02",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": [
+    {
+     "name": "website",
+     "value": "<a href=\"https://facesfeed.com/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">facesfeed.com/</span><span class=\"invisible\"></span></a>",
+     "verified_at": null
+    }
+   ]
+  },
+  {
+   "id": "116996710960781990",
+   "username": "chloepicard",
+   "acct": "chloepicard",
+   "display_name": "Chloé Picard",
+   "locked": false,
+   "bot": false,
+   "discoverable": null,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-07-28T00:00:00.000Z",
+   "note": "<p>Étudiante en mode</p>",
+   "url": "https://mastodon.social/@chloepicard",
+   "uri": "https://mastodon.social/ap/users/116996710960781990",
+   "avatar": "https://files.mastodon.social/accounts/avatars/116/996/710/960/781/990/original/8dbabc66cfdc9e22.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/116/996/710/960/781/990/original/8dbabc66cfdc9e22.png",
+   "avatar_description": "",
+   "header": "https://files.mastodon.social/accounts/headers/116/996/710/960/781/990/original/9bf13ee2d199c5c3.png",
+   "header_static": "https://files.mastodon.social/accounts/headers/116/996/710/960/781/990/original/9bf13ee2d199c5c3.png",
+   "header_description": "",
+   "followers_count": 8,
+   "following_count": 4,
+   "statuses_count": 16,
+   "last_status_at": "2026-09-03",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "116986221819487631",
+   "username": "camille_martin_90",
+   "acct": "camille_martin_90",
+   "display_name": "Cam_90",
+   "locked": false,
+   "bot": false,
+   "discoverable": true,
+   "indexable": true,
+   "group": false,
+   "created_at": "2026-07-26T00:00:00.000Z",
+   "note": "<p><a href=\"https://mastodon.social/tags/UFO\" class=\"mention hashtag\" rel=\"tag\">#<span>UFO</span></a> <a href=\"https://mastodon.social/tags/IT\" class=\"mention hashtag\" rel=\"tag\">#<span>IT</span></a></p>",
+   "url": "https://mastodon.social/@camille_martin_90",
+   "uri": "https://mastodon.social/ap/users/116986221819487631",
+   "avatar": "https://files.mastodon.social/accounts/avatars/116/986/221/819/487/631/original/e1c538be63060e68.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/116/986/221/819/487/631/original/e1c538be63060e68.png",
+   "avatar_description": "",
+   "header": "https://files.mastodon.social/accounts/headers/116/986/221/819/487/631/original/43d0a8c6af74e8d5.png",
+   "header_static": "https://files.mastodon.social/accounts/headers/116/986/221/819/487/631/original/43d0a8c6af74e8d5.png",
+   "header_description": "",
+   "followers_count": 7,
+   "following_count": 5,
+   "statuses_count": 2,
+   "last_status_at": "2026-08-14",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "116811045917370596",
+   "username": "annabelle_67",
+   "acct": "annabelle_67",
+   "display_name": "Annabelle",
+   "locked": false,
+   "bot": false,
+   "discoverable": false,
+   "indexable": true,
+   "group": false,
+   "created_at": "2026-06-25T00:00:00.000Z",
+   "note": "<p>J&#39;aime ma famille et les beaux arts</p>",
+   "url": "https://mastodon.social/@annabelle_67",
+   "uri": "https://mastodon.social/ap/users/116811045917370596",
+   "avatar": "https://files.mastodon.social/accounts/avatars/116/811/045/917/370/596/original/cb4e9d8e8bfd29a2.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/116/811/045/917/370/596/original/cb4e9d8e8bfd29a2.png",
+   "avatar_description": "J'aime l'art",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 8,
+   "following_count": 5,
+   "statuses_count": 17,
+   "last_status_at": "2026-09-09",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "116800089150258026",
+   "username": "apicard1",
+   "acct": "apicard1",
+   "display_name": "",
+   "locked": false,
+   "bot": false,
+   "discoverable": null,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-06-23T00:00:00.000Z",
+   "note": "<p>Traducteur technique FR/EN | <a href=\"https://mastodon.social/tags/localisation\" class=\"mention hashtag\" rel=\"tag\">#<span>localisation</span></a> <a href=\"https://mastodon.social/tags/CAT\" class=\"mention hashtag\" rel=\"tag\">#<span>CAT</span></a> <a href=\"https://mastodon.social/tags/OpenSource\" class=\"mention hashtag\" rel=\"tag\">#<span>OpenSource</span></a><br />Freelance</p>",
+   "url": "https://mastodon.social/@apicard1",
+   "uri": "https://mastodon.social/ap/users/116800089150258026",
+   "avatar": "https://files.mastodon.social/accounts/avatars/116/800/089/150/258/026/original/99e22aaaa0a82342.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/116/800/089/150/258/026/original/99e22aaaa0a82342.png",
+   "avatar_description": "Traducteur technique FR/EN  | #localisation #CAT #OpenSource\r\nFreelance",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 9,
+   "following_count": 11,
+   "statuses_count": 13,
+   "last_status_at": "2026-09-05",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  }
+ ],
+ "following": [
+  {
+   "id": "117129480238132363",
+   "username": "facesfeed",
+   "acct": "facesfeed",
+   "display_name": "",
+   "locked": false,
+   "bot": false,
+   "discoverable": null,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-08-20T00:00:00.000Z",
+   "note": "<p>Find your interests. Follow their story — news, videos and events in one place.</p>",
+   "url": "https://mastodon.social/@facesfeed",
+   "uri": "https://mastodon.social/ap/users/117129480238132363",
+   "avatar": "https://files.mastodon.social/accounts/avatars/117/129/480/238/132/363/original/899dcfe83fb08d9e.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/117/129/480/238/132/363/original/899dcfe83fb08d9e.png",
+   "avatar_description": "Find your interests. Follow their story — news, videos and events in one place.\r\n",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 8,
+   "following_count": 40,
+   "statuses_count": 535,
+   "last_status_at": "2026-12-02",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": [
+    {
+     "name": "website",
+     "value": "<a href=\"https://facesfeed.com/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">facesfeed.com/</span><span class=\"invisible\"></span></a>",
+     "verified_at": null
+    }
+   ]
+  },
+  {
+   "id": "116811045917370596",
+   "username": "annabelle_67",
+   "acct": "annabelle_67",
+   "display_name": "Annabelle",
+   "locked": false,
+   "bot": false,
+   "discoverable": false,
+   "indexable": true,
+   "group": false,
+   "created_at": "2026-06-25T00:00:00.000Z",
+   "note": "<p>J&#39;aime ma famille et les beaux arts</p>",
+   "url": "https://mastodon.social/@annabelle_67",
+   "uri": "https://mastodon.social/ap/users/116811045917370596",
+   "avatar": "https://files.mastodon.social/accounts/avatars/116/811/045/917/370/596/original/cb4e9d8e8bfd29a2.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/116/811/045/917/370/596/original/cb4e9d8e8bfd29a2.png",
+   "avatar_description": "J'aime l'art",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 8,
+   "following_count": 5,
+   "statuses_count": 17,
+   "last_status_at": "2026-09-09",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "116996710960781990",
+   "username": "chloepicard",
+   "acct": "chloepicard",
+   "display_name": "Chloé Picard",
+   "locked": false,
+   "bot": false,
+   "discoverable": null,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-07-28T00:00:00.000Z",
+   "note": "<p>Étudiante en mode</p>",
+   "url": "https://mastodon.social/@chloepicard",
+   "uri": "https://mastodon.social/ap/users/116996710960781990",
+   "avatar": "https://files.mastodon.social/accounts/avatars/116/996/710/960/781/990/original/8dbabc66cfdc9e22.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/116/996/710/960/781/990/original/8dbabc66cfdc9e22.png",
+   "avatar_description": "",
+   "header": "https://files.mastodon.social/accounts/headers/116/996/710/960/781/990/original/9bf13ee2d199c5c3.png",
+   "header_static": "https://files.mastodon.social/accounts/headers/116/996/710/960/781/990/original/9bf13ee2d199c5c3.png",
+   "header_description": "",
+   "followers_count": 8,
+   "following_count": 4,
+   "statuses_count": 16,
+   "last_status_at": "2026-09-03",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "116986221819487631",
+   "username": "camille_martin_90",
+   "acct": "camille_martin_90",
+   "display_name": "Cam_90",
+   "locked": false,
+   "bot": false,
+   "discoverable": true,
+   "indexable": true,
+   "group": false,
+   "created_at": "2026-07-26T00:00:00.000Z",
+   "note": "<p><a href=\"https://mastodon.social/tags/UFO\" class=\"mention hashtag\" rel=\"tag\">#<span>UFO</span></a> <a href=\"https://mastodon.social/tags/IT\" class=\"mention hashtag\" rel=\"tag\">#<span>IT</span></a></p>",
+   "url": "https://mastodon.social/@camille_martin_90",
+   "uri": "https://mastodon.social/ap/users/116986221819487631",
+   "avatar": "https://files.mastodon.social/accounts/avatars/116/986/221/819/487/631/original/e1c538be63060e68.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/116/986/221/819/487/631/original/e1c538be63060e68.png",
+   "avatar_description": "",
+   "header": "https://files.mastodon.social/accounts/headers/116/986/221/819/487/631/original/43d0a8c6af74e8d5.png",
+   "header_static": "https://files.mastodon.social/accounts/headers/116/986/221/819/487/631/original/43d0a8c6af74e8d5.png",
+   "header_description": "",
+   "followers_count": 7,
+   "following_count": 5,
+   "statuses_count": 2,
+   "last_status_at": "2026-08-14",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "116551661090644184",
+   "username": "laurenceOfSuburbia",
+   "acct": "laurenceOfSuburbia@lemmy.world",
+   "display_name": "",
+   "locked": false,
+   "bot": false,
+   "discoverable": false,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-05-10T00:00:00.000Z",
+   "note": "",
+   "url": "https://lemmy.world/u/laurenceOfSuburbia",
+   "uri": "https://lemmy.world/u/laurenceOfSuburbia",
+   "avatar": "https://files.mastodon.social/cache/accounts/avatars/116/551/661/090/644/184/original/d4e8be6a2f6d189b.jpeg",
+   "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/116/551/661/090/644/184/original/d4e8be6a2f6d189b.jpeg",
+   "avatar_description": "",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 3,
+   "following_count": 0,
+   "statuses_count": 0,
+   "last_status_at": "2026-10-04",
+   "hide_collections": true,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "fields": []
+  },
+  {
+   "id": "109727399131785430",
+   "username": "memes",
+   "acct": "memes@sopuli.xyz",
+   "display_name": "Memes",
+   "locked": false,
+   "bot": false,
+   "discoverable": false,
+   "indexable": false,
+   "group": true,
+   "created_at": "2022-08-12T00:00:00.000Z",
+   "note": "<p><a href=\"https://lemmy.ca/post/5635462\" rel=\"nofollow noopener\" target=\"_blank\"></a></p>\n<p>Post memes here.</p>\n<p><em>A meme is an idea, behavior, or style that spreads by means of imitation from person to person within a culture and often carries symbolic meaning representing a particular phenomenon or theme.</em></p>\n<p><em>An Internet meme or meme, is a cultural item that is spread via the Internet, often through social media platforms. The name is by the concept of memes proposed by Richard Dawkins in 1972. Internet memes can take various forms, such as images, videos, GIFs, and various other viral sensations.</em></p>\n<ul>\n<li>Wait at least 2 months before reposting</li>\n<li>No explicitly political content (about political figures, political events, elections and so on), <a href=\"https://lemmy.ca/c/politicalmemes\" rel=\"nofollow noopener\" target=\"_blank\">!politicalmemes@lemmy.ca</a> can be better place for that</li>\n<li>Use NSFW marking accordingly</li>\n</ul>\n \n<p>Laittakaa meemejä tänne.</p>\n<ul>\n<li>Odota ainakin 2 kuukautta ennen meemin postaamista uudelleen</li>\n<li>Ei selkeän poliittista sisältöä (poliitikoista, poliittisista tapahtumista, vaaleista jne) parempi paikka esim. <a href=\"https://lemmy.ca/c/politicalmemes\" rel=\"nofollow noopener\" target=\"_blank\">!politicalmemes@lemmy.ca</a></li>\n<li>Merkitse K18-sisältö tarpeen mukaan</li>\n</ul>\n",
+   "url": "https://sopuli.xyz/c/memes",
+   "uri": "https://sopuli.xyz/c/memes",
+   "avatar": "https://files.mastodon.social/cache/accounts/avatars/109/727/399/131/785/430/original/89f784bc2d0ac494.jpeg",
+   "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/109/727/399/131/785/430/original/89f784bc2d0ac494.jpeg",
+   "avatar_description": "",
+   "header": "https://files.mastodon.social/cache/accounts/headers/109/727/399/131/785/430/original/8970f6682f8bd2df.jpeg",
+   "header_static": "https://files.mastodon.social/cache/accounts/headers/109/727/399/131/785/430/original/8970f6682f8bd2df.jpeg",
+   "header_description": "",
+   "followers_count": 17174,
+   "following_count": 0,
+   "statuses_count": 6534,
+   "last_status_at": "2026-12-02",
+   "hide_collections": true,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "fields": []
+  },
+  {
+   "id": "110532145845285794",
+   "username": "memes",
+   "acct": "memes@lemmy.world",
+   "display_name": "memes",
+   "locked": false,
+   "bot": false,
+   "discoverable": false,
+   "indexable": false,
+   "group": true,
+   "created_at": "2023-06-09T00:00:00.000Z",
+   "note": "<p><strong>Community rules</strong></p>\n1. Be civil<p>No trolling, bigotry or other insulting / annoying behaviour\n</p>\n2. No politics<p>This is non-politics community. For political memes please go to <a href=\"https://lemmy.world/c/politicalmemes\" rel=\"nofollow noopener\" target=\"_blank\">!politicalmemes@lemmy.world</a>\n</p>\n3. No recent reposts<p>Check for reposts when posting a meme, you can only repost after 1 month\n</p>\n4. No bots<p>No bots without the express approval of the mods or the admins\n</p>\n5. No Spam/Ads/AI Slop<p>No advertisements or spam. This is an instance rule and the only way to live. We also consider AI slop to be spam in this community and is subject to removal.\n</p>\n<p><strong></strong></p>\n<p><strong></strong></p>\n<p><a href=\"https://lemmy.world/post/22128226\" rel=\"nofollow noopener\" target=\"_blank\">A collection of some classic Lemmy memes for your enjoyment</a></p>\n<p><strong></strong></p>\n<p><strong></strong></p>\n<p><strong>Sister communities</strong></p>\n<ul>\n<li><a href=\"https://lemmy.world/c/tenforward\" rel=\"nofollow noopener\" target=\"_blank\">!tenforward@lemmy.world</a>  : Star Trek memes, chat and shitposts</li>\n<li><a href=\"https://lemmy.world/c/lemmyshitpost\" rel=\"nofollow noopener\" target=\"_blank\">!lemmyshitpost@lemmy.world</a> : Lemmy Shitposts, anything and everything goes.</li>\n<li><a href=\"https://lemmy.world/c/linuxmemes\" rel=\"nofollow noopener\" target=\"_blank\">!linuxmemes@lemmy.world</a> : Linux themed memes</li>\n<li><a href=\"https://lemmy.world/c/comicstrips\" rel=\"nofollow noopener\" target=\"_blank\">!comicstrips@lemmy.world</a> : for those who love comic stories.</li>\n</ul>\n",
+   "url": "https://lemmy.world/c/memes",
+   "uri": "https://lemmy.world/c/memes",
+   "avatar": "https://files.mastodon.social/cache/accounts/avatars/110/532/145/845/285/794/original/8f3aa35e1f9ffdd8.png",
+   "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/110/532/145/845/285/794/original/8f3aa35e1f9ffdd8.png",
+   "avatar_description": "",
+   "header": "https://files.mastodon.social/cache/accounts/headers/110/532/145/845/285/794/original/345332696c45b3a5.png",
+   "header_static": "https://files.mastodon.social/cache/accounts/headers/110/532/145/845/285/794/original/345332696c45b3a5.png",
+   "header_description": "",
+   "followers_count": 23358,
+   "following_count": 0,
+   "statuses_count": 4257,
+   "last_status_at": "2026-12-02",
+   "hide_collections": true,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "fields": []
+  },
+  {
+   "id": "116800089150258026",
+   "username": "apicard1",
+   "acct": "apicard1",
+   "display_name": "",
+   "locked": false,
+   "bot": false,
+   "discoverable": null,
+   "indexable": false,
+   "group": false,
+   "created_at": "2026-06-23T00:00:00.000Z",
+   "note": "<p>Traducteur technique FR/EN | <a href=\"https://mastodon.social/tags/localisation\" class=\"mention hashtag\" rel=\"tag\">#<span>localisation</span></a> <a href=\"https://mastodon.social/tags/CAT\" class=\"mention hashtag\" rel=\"tag\">#<span>CAT</span></a> <a href=\"https://mastodon.social/tags/OpenSource\" class=\"mention hashtag\" rel=\"tag\">#<span>OpenSource</span></a><br />Freelance</p>",
+   "url": "https://mastodon.social/@apicard1",
+   "uri": "https://mastodon.social/ap/users/116800089150258026",
+   "avatar": "https://files.mastodon.social/accounts/avatars/116/800/089/150/258/026/original/99e22aaaa0a82342.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/116/800/089/150/258/026/original/99e22aaaa0a82342.png",
+   "avatar_description": "Traducteur technique FR/EN  | #localisation #CAT #OpenSource\r\nFreelance",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 9,
+   "following_count": 11,
+   "statuses_count": 13,
+   "last_status_at": "2026-09-05",
+   "hide_collections": null,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "noindex": false,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": []
+  },
+  {
+   "id": "107297446378275528",
+   "username": "memes",
+   "acct": "memes@lemmy.ml",
+   "display_name": "Memes",
+   "locked": false,
+   "bot": false,
+   "discoverable": false,
+   "indexable": false,
+   "group": true,
+   "created_at": "2019-04-25T00:00:00.000Z",
+   "note": "<p><strong>Rules:</strong></p>\n<ol>\n<li>Be civil and nice.</li>\n<li>Try not to excessively repost, as a rule of thumb, wait at least 2 months to do it if you <em>have</em> to.</li>\n</ol>\n",
+   "url": "https://lemmy.ml/c/memes",
+   "uri": "https://lemmy.ml/c/memes",
+   "avatar": "https://files.mastodon.social/cache/accounts/avatars/107/297/446/378/275/528/original/10b4160d859a6156.png",
+   "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/107/297/446/378/275/528/original/10b4160d859a6156.png",
+   "avatar_description": "",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 57311,
+   "following_count": 0,
+   "statuses_count": 4503,
+   "last_status_at": "2026-12-02",
+   "hide_collections": true,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "fields": []
+  },
+  {
+   "id": "111926352658426929",
+   "username": "thenewsdesk",
+   "acct": "thenewsdesk@flipboard.com",
+   "display_name": "The News Desk",
+   "locked": false,
+   "bot": false,
+   "discoverable": true,
+   "indexable": true,
+   "group": false,
+   "created_at": "2024-02-12T00:00:00.000Z",
+   "note": "<p>The top headlines in news, tech, business, sports, entertainment and more — curated by Flipboard's human editors and our trusted algorithm. This account powers Flipboard's \"Daily Edition\" news digest.</p><p>Follow to see posts from the official <a href=\"https://flipboard.com/@thenewsdesk\" rel=\"nofollow noopener\" target=\"_blank\">The News Desk</a> Flipboard profile.</p>",
+   "url": "https://flipboard.com/@thenewsdesk",
+   "uri": "https://flipboard.com/users/thenewsdesk",
+   "avatar": "https://files.mastodon.social/cache/accounts/avatars/111/926/352/658/426/929/original/37e032f80b54845b.jpeg",
+   "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/111/926/352/658/426/929/original/37e032f80b54845b.jpeg",
+   "avatar_description": "",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 233490985,
+   "following_count": 76,
+   "statuses_count": 1383841,
+   "last_status_at": "2026-12-02",
+   "hide_collections": false,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "feature_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "fields": []
+  },
+  {
+   "id": "109415123660873748",
+   "username": "GrapheneOS",
+   "acct": "GrapheneOS@grapheneos.social",
+   "display_name": "GrapheneOS",
+   "locked": false,
+   "bot": false,
+   "discoverable": true,
+   "indexable": true,
+   "group": false,
+   "created_at": "2022-11-27T00:00:00.000Z",
+   "note": "<p>Open source privacy and security focused mobile OS with Android app compatibility.</p>",
+   "url": "https://grapheneos.social/@GrapheneOS",
+   "uri": "https://grapheneos.social/users/GrapheneOS",
+   "avatar": "https://files.mastodon.social/cache/accounts/avatars/109/415/123/660/873/748/original/3bdbb29acde149ae.png",
+   "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/109/415/123/660/873/748/original/3bdbb29acde149ae.png",
+   "avatar_description": "",
+   "header": "https://mastodon.social/headers/original/missing.png",
+   "header_static": "https://mastodon.social/headers/original/missing.png",
+   "header_description": "",
+   "followers_count": 46496,
+   "following_count": 0,
+   "statuses_count": 19718,
+   "last_status_at": "2026-12-02",
+   "hide_collections": false,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "feature_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "fields": [
+    {
+     "name": "Website",
+     "value": "<a href=\"https://grapheneos.org/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">grapheneos.org/</span><span class=\"invisible\"></span></a>",
+     "verified_at": "2026-12-02T16:15:47.736+00:00"
+    },
+    {
+     "name": "Forum",
+     "value": "<a href=\"https://discuss.grapheneos.org/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">discuss.grapheneos.org/</span><span class=\"invisible\"></span></a>",
+     "verified_at": null
+    },
+    {
+     "name": "X",
+     "value": "<a href=\"https://x.com/GrapheneOS\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">x.com/GrapheneOS</span><span class=\"invisible\"></span></a>",
+     "verified_at": null
+    },
+    {
+     "name": "GitHub",
+     "value": "<a href=\"https://github.com/GrapheneOS\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/GrapheneOS</span><span class=\"invisible\"></span></a>",
+     "verified_at": "2026-12-02T16:15:52.370+00:00"
+    }
+   ]
+  },
+  {
+   "id": "109315961014974316",
+   "username": "skeletor",
+   "acct": "skeletor@mas.to",
+   "display_name": "Inspirational Skeletor💀",
+   "locked": false,
+   "bot": false,
+   "discoverable": true,
+   "indexable": false,
+   "group": false,
+   "created_at": "2022-11-08T00:00:00.000Z",
+   "note": "<p>Be inspired or be DESTROYED</p>",
+   "url": "https://mas.to/@skeletor",
+   "uri": "https://mas.to/users/skeletor",
+   "avatar": "https://files.mastodon.social/cache/accounts/avatars/109/315/961/014/974/316/original/3a36843f0c2baecf.jpg",
+   "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/109/315/961/014/974/316/original/3a36843f0c2baecf.jpg",
+   "avatar_description": "",
+   "header": "https://files.mastodon.social/cache/accounts/headers/109/315/961/014/974/316/original/7baff7e2ef2a3e7c.png",
+   "header_static": "https://files.mastodon.social/cache/accounts/headers/109/315/961/014/974/316/original/7baff7e2ef2a3e7c.png",
+   "header_description": "",
+   "followers_count": 41096,
+   "following_count": 666,
+   "statuses_count": 2152,
+   "last_status_at": "2026-12-02",
+   "hide_collections": false,
+   "show_media": true,
+   "show_media_replies": true,
+   "show_featured": true,
+   "feature_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "fields": [
+    {
+     "name": "Threads",
+     "value": "<a href=\"https://www.threads.net/@inspirationalskeletor\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">threads.net/@inspirationalskel</span><span class=\"invisible\">etor</span></a>",
+     "verified_at": null
+    },
+    {
+     "name": "Bluesky",
+     "value": "<a href=\"https://bsky.app/profile/skeletorinspires.bsky.social\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">bsky.app/profile/skeletorinspi</span><span class=\"invisible\">res.bsky.social</span></a>",
+     "verified_at": null
+    }
+   ]
+  }
+ ],
+ "edit_history": {},
+ "fetched_at": "2026-12-02T22:27:08"
+}

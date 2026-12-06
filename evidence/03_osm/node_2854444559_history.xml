@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1305560 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2854444559" visible="true" version="1" changeset="22305734" timestamp="2014-05-13T06:03:07Z" user="zachmap" uid="2072914" lat="48.5848572" lon="7.7739655">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="19"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Boulevard de la Marne"/>
+  <tag k="name" v="Boulangerie Patisserie"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="2" changeset="22930746" timestamp="2014-06-14T18:38:34Z" user="AmiFritz" uid="172867" lat="48.5848691" lon="7.7739434">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="19"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Boulevard de la Marne"/>
+  <tag k="name" v="Boulangerie Patisserie"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="3" changeset="56703873" timestamp="2018-02-26T22:03:21Z" user="AmiFritz" uid="172867" lat="48.5848691" lon="7.7739434">
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="name" v="Boulangerie Patisserie"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="4" changeset="84067864" timestamp="2020-04-24T15:03:18Z" user="s_Frantz" uid="47355" lat="48.5848691" lon="7.7739434">
+  <tag k="access:covid19" v="yes"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="delivery:covid19" v="no"/>
+  <tag k="description:covid19" v="Pour les commandes à retirer sur place, avant 10h du matin la veille"/>
+  <tag k="name" v="Boulangerie Patisserie"/>
+  <tag k="opening_hours:covid19" v="Mo-Su 07:00-12:00"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="5" changeset="136757123" timestamp="2023-05-30T17:44:52Z" user="Timothée Goguely" uid="2525649" lat="48.5848691" lon="7.7739434">
+  <tag k="access:covid19" v="yes"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="delivery:covid19" v="no"/>
+  <tag k="description:covid19" v="Pour les commandes à retirer sur place, avant 10h du matin la veille"/>
+  <tag k="name" v="Boulangerie Patisserie"/>
+  <tag k="opening_hours" v="Mo-Fr 06:30-19:00; Sa 06:30-13:00; Su 08:00-12:15; Mo off"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="6" changeset="156501120" timestamp="2024-09-11T19:56:01Z" user="@LS@" uid="2046159" lat="48.5848691" lon="7.7739434">
+  <tag k="access:covid19" v="yes"/>
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="19"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Boulevard de la Marne"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="delivery:covid19" v="no"/>
+  <tag k="description:covid19" v="Pour les commandes à retirer sur place, avant 10h du matin la veille"/>
+  <tag k="name" v="Boulangerie Keil"/>
+  <tag k="opening_hours" v="Mo-Fr 06:30-19:00; Sa 06:30-13:00; Su 08:00-12:15; Mo off"/>
+  <tag k="phone" v="+33 3 88 61 82 93"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="7" changeset="167829920" timestamp="2025-06-19T14:39:52Z" user="karr4s" uid="14668744" lat="48.5848691" lon="7.7739434">
+  <tag k="access:covid19" v="yes"/>
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="19"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Boulevard de la Marne"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="delivery:covid19" v="no"/>
+  <tag k="description:covid19" v="Pour les commandes à retirer sur place, avant 10h du matin la veille"/>
+  <tag k="name" v="Boulangerie Keil"/>
+  <tag k="opening_hours" v="Mo-Fr 06:30-19:00; Sa 06:30-13:00; Su 08:00-12:15; Mo off"/>
+  <tag k="phone" v="+33 3 88 61 82 93"/>
+  <tag k="ref:FR:SIRET" v="52142950600012"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="8" changeset="172313405" timestamp="2025-09-22T19:57:38Z" user="Hervé TUC" uid="922338" lat="48.5848691" lon="7.7739434">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="19"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Boulevard de la Marne"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="name" v="Boulangerie Keil"/>
+  <tag k="opening_hours" v="Mo-Fr 06:30-19:00; Sa 06:30-13:00; Su 08:00-12:15; Mo off"/>
+  <tag k="phone" v="+33 3 88 61 82 93"/>
+  <tag k="ref:FR:SIRET" v="52142950600012"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="9" changeset="186039119" timestamp="2026-07-20T04:55:03Z" user="Denis_Helfer" uid="22165" lat="48.5848691" lon="7.7739434">
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="name" v="Boulangerie Keil"/>
+  <tag k="opening_hours" v="Mo-Fr 06:30-19:00; Sa 06:30-13:00; Su 08:00-12:15; Mo off"/>
+  <tag k="phone" v="+33 3 88 61 82 93"/>
+  <tag k="ref:FR:SIRET" v="52142950600012"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="10" changeset="186624765" timestamp="2026-07-30T06:05:50Z" user="melecva" uid="24334845" lat="48.5848651" lon="7.7739472">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="19"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Boulevard de la Marne"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="name" v="Boulangerie Keil"/>
+  <tag k="opening_hours" v="Mo-Fr 06:30-19:00; Sa 06:30-13:00; Su 08:00-12:15; Mo off"/>
+  <tag k="phone" v="+33 3 88 61 82 93"/>
+  <tag k="ref:FR:SIRET" v="52142950600012"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="11" changeset="187075201" timestamp="2026-08-07T09:29:47Z" user="melecva" uid="24334845" lat="48.5848651" lon="7.7739472">
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="name" v="Boulangerie Keil"/>
+  <tag k="opening_hours" v="Mo-Fr 06:30-19:00; Sa 06:30-13:00; Su 08:00-12:15; Mo off"/>
+  <tag k="phone" v="+33 3 88 61 82 93"/>
+  <tag k="ref:FR:SIRET" v="52142950600012"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="12" changeset="187489910" timestamp="2026-08-15T13:51:54Z" user="apicard1" uid="24243936" lat="48.5848651" lon="7.7739472">
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="name" v="Boulangerie Keil"/>
+  <tag k="opening_hours" v="Mo-Fr 06:30-19:00; Sa 06:30-13:00; Su 07:30-12:00; "/>
+  <tag k="phone" v="+33 3 88 61 82 93"/>
+  <tag k="ref:FR:SIRET" v="52142950600012"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+ <node id="2854444559" visible="true" version="13" changeset="187570218" timestamp="2026-08-17T07:02:26Z" user="jubonhomme" uid="591984" lat="48.5848651" lon="7.7739472">
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="19"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Boulevard de la Marne"/>
+  <tag k="contact:website" v="https://www.maison-keil.fr/"/>
+  <tag k="name" v="Boulangerie Keil"/>
+  <tag k="opening_hours" v="Tu-Fr 06:30-19:00; Sa 06:30-13:00; Su 07:30-12:00"/>
+  <tag k="phone" v="+33 3 88 61 82 93"/>
+  <tag k="ref:FR:SIRET" v="52142950600012"/>
+  <tag k="shop" v="bakery"/>
+ </node>
+</osm>

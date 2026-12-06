@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6" generator="openstreetmap-cgimap 2.1.1 (1305547 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <modify>
+  <node id="5132843921" visible="true" version="9" changeset="188328872" timestamp="2026-08-31T20:24:26Z" user="apicard1" uid="24243936" lat="48.5801144" lon="7.7492917">
+   <tag k="addr:city" v="Strasbourg"/>
+   <tag k="addr:housenumber" v="16"/>
+   <tag k="addr:postcode" v="67000"/>
+   <tag k="addr:street" v="Rue des Tonneliers"/>
+   <tag k="amenity" v="restaurant"/>
+   <tag k="check_date" v="2026-08-11"/>
+   <tag k="diet:vegetarian" v="no"/>
+   <tag k="name" v="Au petit tonnelier"/>
+   <tag k="opening_hours" v="Tu-Fr 12:00-14:00, 19:00-22:00; Sa 12:00-14:00, 19:00-22:30"/>
+   <tag k="ref:FR:SIRET" v="40165145000017"/>
+   <tag k="wheelchair" v="limited"/>
+  </node>
+ </modify>
+</osmChange>

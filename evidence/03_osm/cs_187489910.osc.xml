@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6" generator="openstreetmap-cgimap 2.1.1 (1281910 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <modify>
+  <node id="2854444559" visible="true" version="12" changeset="187489910" timestamp="2026-08-15T13:51:54Z" user="apicard1" uid="24243936" lat="48.5848651" lon="7.7739472">
+   <tag k="contact:city" v="Strasbourg"/>
+   <tag k="contact:housenumber" v="19"/>
+   <tag k="contact:postcode" v="67000"/>
+   <tag k="contact:street" v="Boulevard de la Marne"/>
+   <tag k="name" v="Boulangerie Keil"/>
+   <tag k="opening_hours" v="Mo-Fr 06:30-19:00; Sa 06:30-13:00; Su 07:30-12:00; "/>
+   <tag k="phone" v="+33 3 88 61 82 93"/>
+   <tag k="ref:FR:SIRET" v="52142950600012"/>
+   <tag k="shop" v="bakery"/>
+  </node>
+ </modify>
+</osmChange>

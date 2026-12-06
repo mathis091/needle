@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1275416 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="9236332049" visible="true" version="1" changeset="113538417" timestamp="2021-11-08T20:51:56Z" user="Benoit Hetru" uid="9310549" lat="48.5831445" lon="7.7544638">
+  <tag k="name" v="Librairie Farfafouilles"/>
+  <tag k="shop" v="books"/>
+ </node>
+ <node id="9236332049" visible="true" version="2" changeset="136376542" timestamp="2023-05-21T15:15:13Z" user="lumadil" uid="19339109" lat="48.5831445" lon="7.7544638">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="5"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Place Saint-Étienne"/>
+  <tag k="name" v="Librairie Farfafouilles"/>
+  <tag k="opening_hours" v="Tu-Sa 10:30-13:00,14:00-18:30"/>
+  <tag k="phone" v="+33 3 88 36 30 88"/>
+  <tag k="shop" v="books"/>
+  <tag k="website" v="http://farfafouilles.canalblog.com/"/>
+ </node>
+ <node id="9236332049" visible="true" version="3" changeset="173936970" timestamp="2025-10-29T16:00:06Z" user="Bastian Greshake Tzovaras" uid="20617622" lat="48.5831445" lon="7.7544638">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="5"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Place Saint-Étienne"/>
+  <tag k="check_date" v="2025-10-29"/>
+  <tag k="name" v="Librairie Farfafouilles"/>
+  <tag k="opening_hours" v="Tu-Sa 10:30-13:00,14:00-18:30"/>
+  <tag k="phone" v="+33 3 88 36 30 88"/>
+  <tag k="shop" v="books"/>
+  <tag k="website" v="http://farfafouilles.canalblog.com/"/>
+ </node>
+ <node id="9236332049" visible="true" version="4" changeset="177919451" timestamp="2026-01-31T09:59:04Z" user="( ͠° ͟ʖ ͡°)" uid="3321961" lat="48.5831553" lon="7.7545276">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="5"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Place Saint-Étienne"/>
+  <tag k="check_date" v="2025-10-29"/>
+  <tag k="name" v="Librairie Farfafouilles"/>
+  <tag k="opening_hours" v="Tu-Sa 10:30-13:00,14:00-18:30"/>
+  <tag k="phone" v="+33 3 88 36 30 88"/>
+  <tag k="shop" v="books"/>
+  <tag k="website" v="http://farfafouilles.canalblog.com/"/>
+ </node>
+ <node id="9236332049" visible="true" version="5" changeset="182970468" timestamp="2026-05-21T11:09:33Z" user="karr4s" uid="14668744" lat="48.5831499" lon="7.7545280">
+  <tag k="check_date" v="2025-10-29"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="5"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Place Saint-Étienne"/>
+  <tag k="name" v="Librairie Farfafouilles"/>
+  <tag k="opening_hours" v="Tu-Sa 10:30-13:00,14:00-18:30"/>
+  <tag k="phone" v="+33 3 88 36 30 88"/>
+  <tag k="shop" v="books"/>
+  <tag k="website" v="http://farfafouilles.canalblog.com/"/>
+ </node>
+ <node id="9236332049" visible="true" version="6" changeset="183123675" timestamp="2026-05-24T19:19:17Z" user="karr4s" uid="14668744" lat="48.5831499" lon="7.7545280">
+  <tag k="check_date" v="2025-10-29"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="5"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Place Saint-Étienne"/>
+  <tag k="name" v="Librairie Farfafouilles"/>
+  <tag k="opening_hours" v="Tu-Sa 10:30-13:00,14:00-18:30"/>
+  <tag k="phone" v="+33 3 88 36 30 88"/>
+  <tag k="ref:FR:SIRET" v="51196005600014"/>
+  <tag k="shop" v="books"/>
+  <tag k="website" v="http://farfafouilles.canalblog.com/"/>
+ </node>
+ <node id="9236332049" visible="true" version="7" changeset="183429519" timestamp="2026-05-31T07:24:50Z" user="b-jazz-bot" uid="9451067" lat="48.5831499" lon="7.7545280">
+  <tag k="check_date" v="2025-10-29"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="5"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Place Saint-Étienne"/>
+  <tag k="name" v="Librairie Farfafouilles"/>
+  <tag k="opening_hours" v="Tu-Sa 10:30-13:00,14:00-18:30"/>
+  <tag k="phone" v="+33 3 88 36 30 88"/>
+  <tag k="ref:FR:SIRET" v="51196005600014"/>
+  <tag k="shop" v="books"/>
+  <tag k="website" v="https://farfafouilles.canalblog.com/"/>
+ </node>
+ <node id="9236332049" visible="true" version="8" changeset="187491221" timestamp="2026-08-15T14:21:10Z" user="apicard1" uid="24243936" lat="48.5831499" lon="7.7545280">
+  <tag k="check_date" v="2025-10-29"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="5"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Place Saint-Étienne"/>
+  <tag k="image" v="https://api.panoramax.xyz/en/index?focus=pic&amp;map=19/48.5830785/7.7545372&amp;pic=1e282f58-2b49-476d-9a41-f15fa363564e&amp;seq=926462ed-38f2-4e11-95d7-f4092699cef6&amp;speed=250&amp;users=default&amp;xyz=351.80/-5.53/35"/>
+  <tag k="name" v="Librairie Farfafouilles"/>
+  <tag k="opening_hours" v="Tu-Sa 10:30-13:00,14:00-18:30"/>
+  <tag k="phone" v="+33 3 88 36 30 88"/>
+  <tag k="ref:FR:SIRET" v="51196005600014"/>
+  <tag k="shop" v="books"/>
+  <tag k="website" v="https://farfafouilles.canalblog.com/"/>
+ </node>
+</osm>

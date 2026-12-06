@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6" generator="openstreetmap-cgimap 2.1.1 (1303413 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <modify>
+  <node id="11775104554" visible="true" version="7" changeset="187744024" timestamp="2026-08-20T13:26:15Z" user="apicard1" uid="24243936" lat="48.5798820" lon="7.7494708">
+   <tag k="addr:city" v="Strasbourg"/>
+   <tag k="addr:housenumber" v="10"/>
+   <tag k="addr:postcode" v="67000"/>
+   <tag k="addr:street" v="Rue des Tonneliers"/>
+   <tag k="amenity" v="cafe"/>
+   <tag k="image" v="https://explore.panoramax.fr/en/index?focus=pic&amp;map=20/48.5798721/7.7493791&amp;pic=b18754ae-7d3f-4ead-a94a-49b80d300d4f&amp;seq=e7d3e82f-e8e8-41bf-bc56-2103a1806d11&amp;speed=250&amp;users=default&amp;xyz=83.64/-7.53/35"/>
+   <tag k="name" v="Aux temps Suspendus"/>
+   <tag k="opening_hours" v="Mo-Sa 08:30-18:00"/>
+   <tag k="outdoor_seating" v="yes"/>
+   <tag k="panoramax" v="b18754ae-7d3f-4ead-a94a-49b80d300d4f"/>
+   <tag k="phone" v="+33986459115"/>
+   <tag k="ref:FR:SIRET" v="98886033400024"/>
+  </node>
+ </modify>
+</osmChange>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6" generator="openstreetmap-cgimap 2.1.1 (1265484 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <modify>
+  <node id="3049597230" visible="true" version="14" changeset="185968120" timestamp="2026-07-18T16:56:01Z" user="apicard1" uid="24243936" lat="48.5843937" lon="7.7578392">
+   <tag k="addr:city" v="Strasbourg"/>
+   <tag k="addr:housenumber" v="30"/>
+   <tag k="addr:postcode" v="67000"/>
+   <tag k="addr:street" v="Avenue de la Marseillaise"/>
+   <tag k="brand" v="Carrefour City"/>
+   <tag k="brand:wikidata" v="Q2940187"/>
+   <tag k="brand:wikipedia" v="fr:Carrefour City"/>
+   <tag k="check_date" v="2025-06-01"/>
+   <tag k="ele" v="0"/>
+   <tag k="name" v="Carrefour City"/>
+   <tag k="opening_hours" v="Mo-Sa 07:00-21:00, Su 09:00-12:45"/>
+   <tag k="operator" v="Carrefour"/>
+   <tag k="payment:cash" v="yes"/>
+   <tag k="payment:credit_cards" v="yes"/>
+   <tag k="payment:debit_cards" v="yes"/>
+   <tag k="phone" v="+33 3 90 23 53 10"/>
+   <tag k="shop" v="convenience"/>
+   <tag k="website" v="https://www.carrefour.fr/magasin/city-strasbourg-marseillaise"/>
+   <tag k="wheelchair" v="yes"/>
+  </node>
+ </modify>
+</osmChange>

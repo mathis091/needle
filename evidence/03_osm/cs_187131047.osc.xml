@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6" generator="openstreetmap-cgimap 2.1.1 (1290650 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <modify>
+  <node id="1211141262" visible="true" version="11" changeset="187131047" timestamp="2026-08-08T12:12:54Z" user="apicard1" uid="24243936" lat="48.5788175" lon="7.7549181">
+   <tag k="addr:city" v="Strasbourg"/>
+   <tag k="addr:housenumber" v="13"/>
+   <tag k="addr:postcode" v="67000"/>
+   <tag k="addr:street" v="Rue des Orphelins"/>
+   <tag k="amenity" v="restaurant"/>
+   <tag k="check_date" v="2024-02-11"/>
+   <tag k="contact:city" v="Strasbourg"/>
+   <tag k="contact:housenumber" v="13"/>
+   <tag k="contact:phone" v="+33 6 28 47 24 54"/>
+   <tag k="contact:postcode" v="67000"/>
+   <tag k="contact:street" v="Rue des Orphelins"/>
+   <tag k="cuisine" v="libanaise;irakienne;lebanese"/>
+   <tag k="delivery" v="no"/>
+   <tag k="diet:vegan" v="yes"/>
+   <tag k="diet:vegetarian" v="yes"/>
+   <tag k="indoor_seating" v="yes"/>
+   <tag k="name" v="Purattu"/>
+   <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+   <tag k="outdoor_seating" v="yes"/>
+   <tag k="ref:FR:SIRET" v="93961201600013"/>
+   <tag k="source" v="survey"/>
+   <tag k="takeaway" v="yes"/>
+   <tag k="website" v="https://restaurantpurattu.com/"/>
+   <tag k="wheelchair" v="limited"/>
+  </node>
+ </modify>
+</osmChange>

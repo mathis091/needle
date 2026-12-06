@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osmChange version="0.6" generator="openstreetmap-cgimap 2.1.1 (1288379 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <modify>
+  <node id="1846887358" visible="true" version="6" changeset="186313007" timestamp="2026-07-24T19:18:08Z" user="apicard1" uid="24243936" lat="48.5814131" lon="7.7570668">
+   <tag k="addr:city" v="Strasbourg"/>
+   <tag k="addr:housenumber" v="18"/>
+   <tag k="addr:postcode" v="67000"/>
+   <tag k="addr:street" v="Rue de la Krutenau"/>
+   <tag k="amenity" v="restaurant"/>
+   <tag k="cuisine" v="syrian"/>
+   <tag k="name" v="Origano"/>
+   <tag k="opening_hours" v="We-Mo 11:30-22:00; Tu closed; "/>
+   <tag k="operator" v="Alsultan 95"/>
+   <tag k="outdoor_seating" v="sidewalk"/>
+   <tag k="phone" v="+33 3 88 25 72 26"/>
+   <tag k="ref:FR:NAF" v="56.10C"/>
+   <tag k="ref:FR:SIREN" v="931299887"/>
+   <tag k="ref:FR:SIRET" v="93129988700014"/>
+  </node>
+ </modify>
+</osmChange>

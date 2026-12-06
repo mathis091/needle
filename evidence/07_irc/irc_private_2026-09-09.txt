@@ -1,0 +1,48 @@
+Source : irc.ufotopia.fr (client web gamja, wss://irc.ufotopia.fr/webirc), salon #private
+Clé : Th3yAr3Watch1ngUs, publiée en commentaire à la fin de https://ufotopia.fr/script.js (« // /join #private Th3yAr3Watch1ngUs »)
+Accès : 2026-12-02 vers 13h25, invité anonyme, lecture seule, aucun message envoyé. Horodatage = heure affichée par le client.
+MOTD du serveur : ASCII art « UFOTOPIA NO TRACKING » ; serveur « created Wed, 09 Sep 2026 19:39:54 UTC » ; salons publics : #chat #cyber #gaming #general #help #linux #osint #random #ufo #urbex
+----------------------------------------------------------------
+09/09/2026
+21:28:20 — 23:19:31 Ell1maCipher, Cam_Code_90 and driftptr have joined, Ell1maCipher has left
+23:19:55 <Cam_Code_90> slt
+23:20:42 <Cam_Code_90> t'es la ?
+23:21:07 <driftptr> yo! ouaip
+23:21:22 <Cam_Code_90> nice =) ca va ?
+23:22:13 <driftptr> trkl et toi ?
+23:30:07 <Cam_Code_90> ca va, mec j'ai trouvé des repo insane
+23:30:49 <driftptr> dsl j'ai été déco
+23:32:18 <Cam_Code_90> ah oui c'est ptet la derniere maj que j'ai du faire sur le serveur, j'avais des pb de DB
+23:32:29 <driftptr> np
+23:33:27 <driftptr> envoie le repo
+23:34:26 <Cam_Code_90> https://github.com/darama22/Malware-Research-Hub
+23:34:52 <Cam_Code_90> j'ai presque peur de l'utiliser aha ^^'
+23:34:57 <driftptr> stylé !
+23:35:32 <Cam_Code_90> je l'ai fork au cas ou
+23:36:28 <driftptr> au fait t'as trouvé du taff ?
+23:37:24 <Cam_Code_90> non c'est la galère pourtant j'ai mis un post sur linked, refait mon CV en mode ATS mais rien...
+23:37:43 <Cam_Code_90> J'ai pleins de réactions à mon post mais aucune proposition
+23:38:03 <Cam_Code_90> t'as pas des contacts ?
+23:38:52 <driftptr> non pas la mais si jamais j'entends des trucs je partage tkt
+23:39:06 <Cam_Code_90> thx <3
+23:40:57 <Cam_Code_90> au fait
+23:41:06 <Cam_Code_90> un CTF ca te chauffe ?
+23:41:11 <driftptr> ouai pk pas
+23:41:17 <driftptr> faut voir
+23:41:50 <Cam_Code_90> rien d'obligatoire c'est juste pour le kiff
+23:43:28 <driftptr> wé
+23:43:34 <Cam_Code_90> ???
+23:43:42 <Cam_Code_90> Y a un truc qui va pas ?
+23:43:46 <driftptr> non rien
+23:43:58 <Cam_Code_90> ca a pas l'air en tout cas
+23:47:31 <driftptr> fait pas semblant tu vis avec maman tu connais la situation
+23:49:26 <driftptr> t'es certainement plus proche des problèmes que moi
+23:49:34 <Cam_Code_90> ...
+23:50:17 <driftptr> la voiture on en parle ?
+23:51:00 <Cam_Code_90> bon écoute je te propose qu'on switch de channel pour discuter plus tranquillement
+23:51:43 <Cam_Code_90> tu sais du quel je parle
+23:51:47 <driftptr> ok
+23:52:30 — 23:52:46 Ell1maCipher has joined, Cam_Code_90 has left
+09/10/2026
+00:29:12 — 00:40:46 user2wpkyhh has joined, driftptr, Ell1maCipher and user2wpkyhh have quit
+[À partir du 17/11/2026 : uniquement des connexions et messages d'autres enquêteurs (txrx, padvu, axelh, Hastur, visiteur, userfxvouvg « /join #secret 3ll1maCipher »…) → hors histoire, exclu des preuves.]

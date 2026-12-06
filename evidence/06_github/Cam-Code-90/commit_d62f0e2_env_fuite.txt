@@ -1,0 +1,15 @@
+commit d62f0e25a7f58a4ff079ee58daa95c6890c9162b
+Author: epitech <camlle.martin.90@gmail.com>
+Date:   Mon Aug 24 11:04:16 2026 +0200
+
+    add temporary environment configuration
+
+diff --git a/.env b/.env
+new file mode 100644
+index 0000000..aac689b
+--- /dev/null
++++ b/.env
+@@ -0,0 +1,3 @@
++IRC_SERVER=irc.ufotopia.fr
++IRC_CHANNEL=#secret
++IRC_CHANNEL_PASSWORD=T3llN0on3

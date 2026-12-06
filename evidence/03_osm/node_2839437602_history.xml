@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1295523 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="2839437602" visible="true" version="1" changeset="22165049" timestamp="2014-05-06T11:58:06Z" user="Denis_Helfer" uid="22165" lat="48.5786367" lon="7.7448954">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:phone" v="03 88 36 22 66"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com/"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="source" v="survey"/>
+ </node>
+ <node id="2839437602" visible="true" version="2" changeset="43390412" timestamp="2016-11-03T21:21:00Z" user="OpenVegeMap" uid="4769623" lat="48.5786367" lon="7.7448954">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:phone" v="03 88 36 22 66"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com/"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="source" v="survey"/>
+ </node>
+ <node id="2839437602" visible="true" version="3" changeset="52805852" timestamp="2017-10-10T20:33:54Z" user="roptat" uid="2805126" lat="48.5786367" lon="7.7448954">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:phone" v="+33 3 88 36 22 66"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com/"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="source" v="survey"/>
+ </node>
+ <node id="2839437602" visible="true" version="4" changeset="54176523" timestamp="2017-11-29T12:40:06Z" user="Zorglub67" uid="508222" lat="48.5786367" lon="7.7448954">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:phone" v="+33 3 88 36 22 66"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com/"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="source" v="survey"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="2839437602" visible="true" version="5" changeset="56252688" timestamp="2018-02-10T23:59:47Z" user="wgeo" uid="497406" lat="48.5786367" lon="7.7448954">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:country" v="FR"/>
+  <tag k="addr:housenumber" v="12"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Quai Finkwiller"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:phone" v="+33 3 88 36 22 66"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com/"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="email" v="strasbourg@bistrodescopains.com"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="opening_hours" v="mo-th, su 12:00-14:00, 19:00-22:30, fr-sa 12:00-14:00, 19:00-23:00"/>
+  <tag k="source" v="survey"/>
+  <tag k="website" v="http://bistrodescopains.com"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="2839437602" visible="true" version="6" changeset="63763230" timestamp="2018-10-22T15:27:38Z" user="AmiFritz" uid="172867" lat="48.5786367" lon="7.7448954">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:country" v="FR"/>
+  <tag k="contact:email" v="strasbourg@bistrodescopains.com"/>
+  <tag k="contact:housenumber" v="12"/>
+  <tag k="contact:phone" v="+33 3 88 36 22 66"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Quai Finkwiller"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com/"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="opening_hours" v="mo-th, su 12:00-14:00, 19:00-22:30, fr-sa 12:00-14:00, 19:00-23:00"/>
+  <tag k="source" v="survey"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="2839437602" visible="true" version="7" changeset="66093439" timestamp="2019-01-07T11:23:02Z" user="vohokudul" uid="9211483" lat="48.5786352" lon="7.7449231">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:country" v="FR"/>
+  <tag k="contact:email" v="strasbourg@bistrodescopains.com"/>
+  <tag k="contact:housenumber" v="12"/>
+  <tag k="contact:phone" v="+33 3 88 36 22 66"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Quai Finkwiller"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com/"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="opening_hours" v="mo-th, su 12:00-14:00, 19:00-22:30, fr-sa 12:00-14:00, 19:00-23:00"/>
+  <tag k="source" v="survey"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="2839437602" visible="true" version="8" changeset="139521414" timestamp="2023-08-06T15:52:28Z" user="scai" uid="118134" lat="48.5786352" lon="7.7449231">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:country" v="FR"/>
+  <tag k="contact:email" v="strasbourg@bistrodescopains.com"/>
+  <tag k="contact:housenumber" v="12"/>
+  <tag k="contact:phone" v="+33 3 88 36 22 66"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Quai Finkwiller"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com/"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="opening_hours" v="mo-th, su 12:00-14:00, 19:00-22:30, fr-sa 12:00-14:00, 19:00-23:00"/>
+  <tag k="outdoor_seating" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="2839437602" visible="true" version="9" changeset="160998226" timestamp="2025-01-04T19:06:31Z" user="redfox_" uid="19788897" lat="48.5786352" lon="7.7449231">
+  <tag k="addr:housenumber" v="12"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Quai Finkwiller"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:country" v="FR"/>
+  <tag k="contact:email" v="strasbourg@bistrodescopains.com"/>
+  <tag k="contact:housenumber" v="12"/>
+  <tag k="contact:phone" v="+33 3 88 36 22 66"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Quai Finkwiller"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="opening_hours" v="mo-th, su 12:00-14:00, 19:00-22:30, fr-sa 12:00-14:00, 19:00-23:00"/>
+  <tag k="outdoor_seating" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="website:menu" v="https://www.bistrotdescopains.com/_files/ugd/534c3c_6fdfd7b67b794c0f9a0a5920e20a93b1.pdf"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="2839437602" visible="true" version="10" changeset="184699206" timestamp="2026-06-27T15:18:35Z" user="jbcharron" uid="8241440" lat="48.5786352" lon="7.7449231">
+  <tag k="addr:housenumber" v="12"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Quai Finkwiller"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:country" v="FR"/>
+  <tag k="contact:email" v="strasbourg@bistrodescopains.com"/>
+  <tag k="contact:housenumber" v="12"/>
+  <tag k="contact:phone" v="+33 3 88 36 22 66"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Quai Finkwiller"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="opening_hours" v="Mo-Th,Su 12:00-14:00,19:00-22:30, Fr-Sa 12:00-14:00,19:00-23:00"/>
+  <tag k="outdoor_seating" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="website:menu" v="https://www.bistrotdescopains.com/_files/ugd/534c3c_6fdfd7b67b794c0f9a0a5920e20a93b1.pdf"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="2839437602" visible="true" version="11" changeset="187702442" timestamp="2026-08-19T17:14:05Z" user="apicard1" uid="24243936" lat="48.5786352" lon="7.7449231">
+  <tag k="addr:housenumber" v="12"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Quai Finkwiller"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:country" v="FR"/>
+  <tag k="contact:email" v="strasbourg@bistrodescopains.com"/>
+  <tag k="contact:housenumber" v="12"/>
+  <tag k="contact:phone" v="+33 3 88 36 22 66"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Quai Finkwiller"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="opening_hours" v="Mo-Fr 11:30-14:30,18:30-22:00, Sa 11:30-15:00,18:30-23:00, Su 11:30-15:00,18:30-22:00"/>
+  <tag k="outdoor_seating" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="website:menu" v="https://www.bistrotdescopains.com/_files/ugd/534c3c_6fdfd7b67b794c0f9a0a5920e20a93b1.pdf"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="2839437602" visible="true" version="12" changeset="190632392" timestamp="2026-10-17T03:28:48Z" user="joelkoen_bot" uid="24386392" lat="48.5786352" lon="7.7449231">
+  <tag k="addr:housenumber" v="12"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Quai Finkwiller"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:email" v="strasbourg@bistrodescopains.com"/>
+  <tag k="contact:housenumber" v="12"/>
+  <tag k="contact:phone" v="+33 3 88 36 22 66"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Quai Finkwiller"/>
+  <tag k="contact:website" v="http://www.bistrotdescopains.com"/>
+  <tag k="diet:vegan" v="no"/>
+  <tag k="diet:vegetarian" v="no"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="name" v="Le Bistrot des Copains"/>
+  <tag k="opening_hours" v="Mo-Fr 11:30-14:30,18:30-22:00, Sa 11:30-15:00,18:30-23:00, Su 11:30-15:00,18:30-22:00"/>
+  <tag k="outdoor_seating" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="website:menu" v="https://www.bistrotdescopains.com/_files/ugd/534c3c_6fdfd7b67b794c0f9a0a5920e20a93b1.pdf"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+</osm>

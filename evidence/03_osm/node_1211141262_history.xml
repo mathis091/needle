@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1265484 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1211141262" visible="true" version="1" changeset="7622246" timestamp="2011-03-20T21:46:59Z" user="PHV" uid="424736" lat="48.5788166" lon="7.7549153">
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue des Orphelins"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="japanese"/>
+  <tag k="name" v="MIN"/>
+ </node>
+ <node id="1211141262" visible="true" version="2" changeset="22031374" timestamp="2014-04-29T20:45:17Z" user="Denis_Helfer" uid="22165" lat="48.5788166" lon="7.7549153">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="japanese"/>
+  <tag k="name" v="MIN"/>
+ </node>
+ <node id="1211141262" visible="true" version="3" changeset="41822586" timestamp="2016-08-31T09:43:54Z" user="breversa" uid="100598" lat="48.5788166" lon="7.7549153">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue des Orphelins"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="thai"/>
+  <tag k="delivery" v="no"/>
+  <tag k="name" v="Phanthong"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+  <tag k="phone" v="+33 3 88 36 02 64"/>
+  <tag k="source" v="survey"/>
+  <tag k="takeaway" v="yes"/>
+  <tag k="website" v="https://www.facebook.com/Phanthongrestaurant"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="1211141262" visible="true" version="4" changeset="41822591" timestamp="2016-08-31T09:44:16Z" user="breversa" uid="100598" lat="48.5788079" lon="7.7549297">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue des Orphelins"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="thai"/>
+  <tag k="delivery" v="no"/>
+  <tag k="name" v="Phanthong"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+  <tag k="phone" v="+33 3 88 36 02 64"/>
+  <tag k="source" v="survey"/>
+  <tag k="takeaway" v="yes"/>
+  <tag k="website" v="https://www.facebook.com/Phanthongrestaurant"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="1211141262" visible="true" version="5" changeset="51143419" timestamp="2017-08-15T14:56:06Z" user="OpenVegeMap" uid="4769623" lat="48.5788079" lon="7.7549297">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue des Orphelins"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="thai"/>
+  <tag k="delivery" v="no"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Phanthong"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+  <tag k="phone" v="+33 3 88 36 02 64"/>
+  <tag k="source" v="survey"/>
+  <tag k="takeaway" v="yes"/>
+  <tag k="website" v="https://www.facebook.com/Phanthongrestaurant"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="1211141262" visible="true" version="6" changeset="54587518" timestamp="2017-12-13T07:21:45Z" user="AmiFritz" uid="172867" lat="48.5788175" lon="7.7549181">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="13"/>
+  <tag k="contact:phone" v="+33 3 88 36 02 64"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Rue des Orphelins"/>
+  <tag k="contact:website" v="https://www.facebook.com/Phanthongrestaurant"/>
+  <tag k="cuisine" v="thai"/>
+  <tag k="delivery" v="no"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Phanthong"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+  <tag k="source" v="survey"/>
+  <tag k="takeaway" v="yes"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="1211141262" visible="true" version="7" changeset="128569887" timestamp="2022-11-06T20:37:12Z" user="Kristjan ESPERANTO" uid="77904" lat="48.5788175" lon="7.7549181">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue des Orphelins"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Phanthongrestaurant"/>
+  <tag k="contact:housenumber" v="13"/>
+  <tag k="contact:phone" v="+33 3 88 36 02 64"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Rue des Orphelins"/>
+  <tag k="cuisine" v="thai"/>
+  <tag k="delivery" v="no"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Phanthong"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+  <tag k="source" v="survey"/>
+  <tag k="takeaway" v="yes"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="1211141262" visible="true" version="8" changeset="147329851" timestamp="2024-02-11T14:28:49Z" user="GeoMechain" uid="10398640" lat="48.5788175" lon="7.7549181">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue des Orphelins"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="check_date" v="2024-02-11"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Phanthongrestaurant"/>
+  <tag k="contact:housenumber" v="13"/>
+  <tag k="contact:phone" v="+33 3 88 36 02 64"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Rue des Orphelins"/>
+  <tag k="cuisine" v="thai"/>
+  <tag k="delivery" v="no"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Phanthong"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+  <tag k="source" v="survey"/>
+  <tag k="takeaway" v="yes"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="1211141262" visible="true" version="9" changeset="156533159" timestamp="2024-09-12T15:13:13Z" user="Aur&amp;lie" uid="21770953" lat="48.5788175" lon="7.7549181">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue des Orphelins"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="check_date" v="2024-02-11"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Phanthongrestaurant"/>
+  <tag k="contact:housenumber" v="13"/>
+  <tag k="contact:phone" v="+33 3 88 36 02 64"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Rue des Orphelins"/>
+  <tag k="cuisine" v="thai"/>
+  <tag k="delivery" v="no"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="name" v="Phanthong"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+  <tag k="outdoor_seating" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="takeaway" v="yes"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="1211141262" visible="true" version="10" changeset="167829920" timestamp="2025-06-19T14:39:52Z" user="karr4s" uid="14668744" lat="48.5788175" lon="7.7549181">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue des Orphelins"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="check_date" v="2024-02-11"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/Phanthongrestaurant"/>
+  <tag k="contact:housenumber" v="13"/>
+  <tag k="contact:phone" v="+33 3 88 36 02 64"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Rue des Orphelins"/>
+  <tag k="cuisine" v="thai"/>
+  <tag k="delivery" v="no"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="name" v="Phanthong"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+  <tag k="outdoor_seating" v="yes"/>
+  <tag k="ref:FR:SIRET" v="53111786900010"/>
+  <tag k="source" v="survey"/>
+  <tag k="takeaway" v="yes"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="1211141262" visible="true" version="11" changeset="187131047" timestamp="2026-08-08T12:12:54Z" user="apicard1" uid="24243936" lat="48.5788175" lon="7.7549181">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue des Orphelins"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="check_date" v="2024-02-11"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="13"/>
+  <tag k="contact:phone" v="+33 6 28 47 24 54"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Rue des Orphelins"/>
+  <tag k="cuisine" v="libanaise;irakienne;lebanese"/>
+  <tag k="delivery" v="no"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="name" v="Purattu"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+  <tag k="outdoor_seating" v="yes"/>
+  <tag k="ref:FR:SIRET" v="93961201600013"/>
+  <tag k="source" v="survey"/>
+  <tag k="takeaway" v="yes"/>
+  <tag k="website" v="https://restaurantpurattu.com/"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="1211141262" visible="true" version="12" changeset="189420608" timestamp="2026-09-22T21:07:24Z" user="K12230LF" uid="21876225" lat="48.5788175" lon="7.7549181">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="13"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue des Orphelins"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="check_date" v="2024-02-11"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="13"/>
+  <tag k="contact:phone" v="+33 6 28 47 24 54"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Rue des Orphelins"/>
+  <tag k="cuisine" v="libanaise;irakienne;lebanese"/>
+  <tag k="delivery" v="no"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="email" v="restaurantpurattu@gmail.com"/>
+  <tag k="indoor_seating" v="yes"/>
+  <tag k="name" v="Purattu"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00,19:00-22:30; Sa 19:00-22:30"/>
+  <tag k="outdoor_seating" v="yes"/>
+  <tag k="ref:FR:SIRET" v="93961201600013"/>
+  <tag k="source" v="survey"/>
+  <tag k="takeaway" v="yes"/>
+  <tag k="website" v="https://restaurantpurattu.com/"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+</osm>

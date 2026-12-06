@@ -1,0 +1,25 @@
+102ff47 2026-07-19 05:41:00 +0200 driftptr <driftptr@proton.me> | readme: document jul19 flags
+c10386d 2026-07-19 05:38:00 +0200 driftptr <driftptr@proton.me> | csv_merge: optional tsv delimiter
+b5a465e 2026-07-19 05:14:00 +0200 driftptr <driftptr@proton.me> | url_ping: retry on transient errors
+591ba23 2026-07-19 04:52:00 +0200 driftptr <driftptr@proton.me> | log_tail_filter: invert match mode (-v)
+c822c32 2026-07-15 21:18:00 +0200 driftptr <driftptr@proton.me> | readme: document url_ping and log filter flags
+7547bce 2026-07-15 19:47:00 +0200 driftptr <driftptr@proton.me> | log_tail_filter: optional line numbers
+4177873 2026-07-15 18:02:00 +0200 driftptr <driftptr@proton.me> | url_ping: add timeout flag
+bb5ae80 2026-07-15 17:15:00 +0200 driftptr <driftptr@proton.me> | add url_ping helper
+6ea6c5f 2026-07-15 16:08:00 +0200 driftptr <driftptr@proton.me> | env_check: load .env if present
+64024f4 2026-07-15 15:22:00 +0200 driftptr <driftptr@proton.me> | json_pretty: clearer errors on invalid json
+ad123ec 2026-07-15 14:38:00 +0200 driftptr <driftptr@proton.me> | cleanup files
+b2108a4 2026-07-14 15:09:00 +0200 driftptr <driftptr@proton.me> | csv_merge: quiet mode
+25a27a4 2026-07-12 23:51:00 +0200 driftptr <driftptr@proton.me> | sync_paths: add TODO on hardcoded path
+b1caa89 2026-07-10 18:27:00 +0200 driftptr <driftptr@proton.me> | requirements: pin requests
+79a68fa 2026-07-08 20:03:00 +0200 driftptr <driftptr@proton.me> | readme: document all scripts
+c39c281 2026-07-05 11:42:00 +0200 driftptr <driftptr@proton.me> | sync_paths: default project root
+2c1fab1 2026-07-02 21:18:00 +0200 driftptr <driftptr@proton.me> | add sync_paths helper
+a137864 2026-06-30 16:55:00 +0200 driftptr <driftptr@proton.me> | log_tail_filter: case insensitive flag
+02b0569 2026-06-24 19:07:00 +0200 driftptr <driftptr@proton.me> | add log_tail_filter
+6f7ca66 2026-06-16 22:48:00 +0200 driftptr <driftptr@proton.me> | csv_merge: handle duplicate keys
+2907a3a 2026-06-03 17:33:00 +0200 driftptr <driftptr@proton.me> | add csv_merge utility
+18fd4bf 2026-05-24 20:11:00 +0200 driftptr <driftptr@proton.me> | env_check: exit codes
+6044774 2026-05-12 18:40:00 +0200 driftptr <driftptr@proton.me> | add env_check for missing vars
+a94c8fa 2026-04-28 21:05:00 +0200 driftptr <driftptr@proton.me> | json_pretty: add stdin support
+0b30b6c 2026-04-15 19:22:00 +0200 driftptr <driftptr@proton.me> | init: json pretty printer

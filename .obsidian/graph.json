@@ -1,0 +1,42 @@
+{
+ "colorGroups": [
+  {
+   "query": "path:mindmap/Personnes",
+   "color": {
+    "a": 1,
+    "rgb": 15026253
+   }
+  },
+  {
+   "query": "path:mindmap/Preuves",
+   "color": {
+    "a": 1,
+    "rgb": 4102991
+   }
+  },
+  {
+   "query": "path:mindmap/Comptes",
+   "color": {
+    "a": 1,
+    "rgb": 3900150
+   }
+  },
+  {
+   "query": "path:mindmap/Hypoth\u00e8ses",
+   "color": {
+    "a": 1,
+    "rgb": 16098596
+   }
+  },
+  {
+   "query": "path:mindmap/M\u00e9thodologie",
+   "color": {
+    "a": 1,
+    "rgb": 9133302
+   }
+  }
+ ],
+ "showAttachments": true,
+ "hideUnresolved": false,
+ "showOrphans": true
+}

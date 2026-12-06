@@ -1,0 +1,7 @@
+{
+  "server": {
+    "url": "wss://irc.ufotopia.fr/webirc",
+    "autoconnect": false,
+    "nick": "user*"
+  }
+}

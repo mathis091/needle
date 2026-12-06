@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1295524 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="1846887358" visible="true" version="1" changeset="12574260" timestamp="2012-08-01T14:02:56Z" user="jacu5243" uid="774084" lat="48.5814235" lon="7.7570910">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="turkish"/>
+  <tag k="name" v="Snack l'Euro"/>
+ </node>
+ <node id="1846887358" visible="true" version="2" changeset="147192382" timestamp="2024-02-07T20:45:29Z" user="Edouard_M" uid="20471472" lat="48.5814235" lon="7.7570910">
+  <tag k="amenity" v="fast_food"/>
+ </node>
+ <node id="1846887358" visible="true" version="3" changeset="147192480" timestamp="2024-02-07T20:45:43Z" user="Edouard_M" uid="20471472" lat="48.5814235" lon="7.7570910">
+  <tag k="amenity" v="fast_food"/>
+  <tag k="name" v="La friitur"/>
+ </node>
+ <node id="1846887358" visible="true" version="4" changeset="167829920" timestamp="2025-06-19T14:39:52Z" user="karr4s" uid="14668744" lat="48.5814235" lon="7.7570910">
+  <tag k="amenity" v="fast_food"/>
+  <tag k="name" v="La friitur"/>
+  <tag k="ref:FR:SIRET" v="83804831200022"/>
+ </node>
+ <node id="1846887358" visible="true" version="5" changeset="185655559" timestamp="2026-07-13T13:49:42Z" user="( ͠° ͟ʖ ͡°)" uid="3321961" lat="48.5814131" lon="7.7570668">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="18"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue de la Krutenau"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="syrian"/>
+  <tag k="name" v="Origano"/>
+  <tag k="operator" v="Alsultan 95"/>
+  <tag k="outdoor_seating" v="sidewalk"/>
+  <tag k="phone" v="+33 3 88 25 72 26"/>
+  <tag k="ref:FR:NAF" v="56.10C"/>
+  <tag k="ref:FR:SIREN" v="931299887"/>
+  <tag k="ref:FR:SIRET" v="93129988700014"/>
+ </node>
+ <node id="1846887358" visible="true" version="6" changeset="186313007" timestamp="2026-07-24T19:18:08Z" user="apicard1" uid="24243936" lat="48.5814131" lon="7.7570668">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="18"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue de la Krutenau"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="syrian"/>
+  <tag k="name" v="Origano"/>
+  <tag k="opening_hours" v="We-Mo 11:30-22:00; Tu closed; "/>
+  <tag k="operator" v="Alsultan 95"/>
+  <tag k="outdoor_seating" v="sidewalk"/>
+  <tag k="phone" v="+33 3 88 25 72 26"/>
+  <tag k="ref:FR:NAF" v="56.10C"/>
+  <tag k="ref:FR:SIREN" v="931299887"/>
+  <tag k="ref:FR:SIRET" v="93129988700014"/>
+ </node>
+ <node id="1846887358" visible="true" version="7" changeset="186393427" timestamp="2026-07-26T11:20:16Z" user="jubonhomme" uid="591984" lat="48.5814131" lon="7.7570668">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="18"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Rue de la Krutenau"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="syrian"/>
+  <tag k="name" v="Origano"/>
+  <tag k="opening_hours" v="Mo-Su 11:30-22:00; Tu closed"/>
+  <tag k="operator" v="Alsultan 95"/>
+  <tag k="outdoor_seating" v="sidewalk"/>
+  <tag k="phone" v="+33 3 88 25 72 26"/>
+  <tag k="ref:FR:NAF" v="56.10C"/>
+  <tag k="ref:FR:SIREN" v="931299887"/>
+  <tag k="ref:FR:SIRET" v="93129988700014"/>
+ </node>
+ <node id="1846887358" visible="true" version="8" changeset="187732684" timestamp="2026-08-20T09:34:01Z" user="Denis_Helfer" uid="22165" lat="48.5814131" lon="7.7570668">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="18"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Rue de la Krutenau"/>
+  <tag k="cuisine" v="syrian"/>
+  <tag k="name" v="Origano"/>
+  <tag k="opening_hours" v="Mo-Su 11:30-22:00; Tu closed"/>
+  <tag k="operator" v="Alsultan 95"/>
+  <tag k="outdoor_seating" v="sidewalk"/>
+  <tag k="phone" v="+33 3 88 25 72 26"/>
+  <tag k="ref:FR:NAF" v="56.10C"/>
+  <tag k="ref:FR:SIREN" v="931299887"/>
+  <tag k="ref:FR:SIRET" v="93129988700014"/>
+ </node>
+</osm>

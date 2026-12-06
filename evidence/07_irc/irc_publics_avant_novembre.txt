@@ -1,0 +1,119 @@
+Salons publics de irc.ufotopia.fr — historique AVANT novembre 2026 (CHATHISTORY AFTER depuis le 2026-08-01, lecture seule, 2026-12-03). Heures en UTC.
+Seuls comptes enregistrés vus dans les arrivées/départs : Cam_Code_90, Ell1maCipher
+
+== MESSAGES ==
+2026-09-09T19:38:56Z #gaming   <Ell1maCipher> hey il y a des gamers dans le chan ?
+2026-09-09T19:40:51Z #gaming   <usertsi6k3h> 🖐️🖐️🖐️
+2026-09-09T19:42:18Z #ufo      <usertsi6k3h> 👽️🛸
+2026-09-10T20:41:40Z #general  <Crayon_eclaire> Rester éclairé : jeanbenoitlehmann.wixsite.com/crayoneclaire
+2026-09-10T20:45:38Z #general  <user07p0m2z> Ha ouai y'a des trucs de conspiration chelou ici
+2026-09-10T20:46:17Z #cyber    <user07p0m2z> Ca fait quoi en cyber ici ?
+2026-09-11T06:36:16Z #gaming   <user68whzwu> 🖐️
+2026-09-11T11:01:39Z #cyber    <user5x6bg1c> ici on fait pas, on observe. le reste tu le comprendras ou pas.
+2026-09-11T14:05:19Z #cyber    <userzbi0d6j> Calme toi Dark Sasuke là 😂
+2026-09-11T14:05:42Z #cyber    <userlx5rgpz> sympa l'ambiance
+2026-09-11T14:10:17Z #cyber    <user5x6bg1c> Toi calme toi surtout, viens pas faire le malin. Un jour tu viendras pleuré ici pour avoir de l'aide mdr
+2026-09-11T14:12:23Z #cyber    <userzbi0d6j> PTDR ?!
+2026-09-11T14:12:52Z #cyber    <user98w5a12> 🍿
+2026-09-12T07:43:36Z #osint    <winston_smith> J’ai l’impression d’être sur écoute. Quelqu’un sait comment je peux vérifier ?
+2026-09-12T09:30:54Z #osint    <userrq3c217> Tu as les codes ussd pour faire une premiere verification sur ton tel, apres tout comportement anormal, batterie qui chauffe appli bizarre installée il faut tt check
+2026-09-12T09:32:31Z #osint    <userrq3c217> Apres tu peux degoogler ton phone avec des os comme graphene os
+2026-09-12T09:34:01Z #osint    <userrq3c217> Il y aussi d'autres options comme des phones customs chez cybermoustache, ils enlevent les camera, les gyro, accelerometre, rfid etc
+2026-09-12T10:03:46Z #urbex    <userg9osjb8> Hello a tous
+2026-09-12T10:04:15Z #urbex    <userg9osjb8> Je suis du bas-rhin, j'ai deja quelques années spots a partager
+2026-09-12T10:05:08Z #urbex    <userg9osjb8> Si jamais on peut discuter tranquillement ici et echanger quelques endroits en dehors des mainstream 😁
+2026-09-20T20:21:50Z #urbex    <user0g56tmh> 👀
+2026-09-25T12:17:42Z #ufo      <usernx1ojav> Je suis Chris mais je reste anonyme 
+2026-09-25T12:18:51Z #ufo      <Christelle> Je suis pas Charlie 
+
+== Arrivées et départs de personnages notables ==
+2026-09-09T19:28:20Z #chat     <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:28:20Z #cyber    <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:28:20Z #gaming   <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:28:20Z #general  <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:28:20Z #help     <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:28:20Z #linux    <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:28:20Z #osint    <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:28:20Z #random   <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:28:20Z #ufo      <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:28:20Z #urbex    <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:29:00Z #chat     <HistServ> BobLazar joined the channel
+2026-09-09T19:29:00Z #cyber    <HistServ> BobLazar joined the channel
+2026-09-09T19:29:00Z #gaming   <HistServ> BobLazar joined the channel
+2026-09-09T19:29:00Z #general  <HistServ> BobLazar joined the channel
+2026-09-09T19:29:00Z #help     <HistServ> BobLazar joined the channel
+2026-09-09T19:29:00Z #linux    <HistServ> BobLazar joined the channel
+2026-09-09T19:29:00Z #osint    <HistServ> BobLazar joined the channel
+2026-09-09T19:29:00Z #random   <HistServ> BobLazar joined the channel
+2026-09-09T19:29:00Z #ufo      <HistServ> BobLazar joined the channel
+2026-09-09T19:29:00Z #urbex    <HistServ> BobLazar joined the channel
+2026-09-09T19:29:03Z #chat     <HistServ> BobLazar quit (connection closed)
+2026-09-09T19:29:03Z #cyber    <HistServ> BobLazar quit (connection closed)
+2026-09-09T19:29:03Z #gaming   <HistServ> BobLazar quit (connection closed)
+2026-09-09T19:29:03Z #general  <HistServ> BobLazar quit (connection closed)
+2026-09-09T19:29:03Z #help     <HistServ> BobLazar quit (connection closed)
+2026-09-09T19:29:03Z #linux    <HistServ> BobLazar quit (connection closed)
+2026-09-09T19:29:03Z #osint    <HistServ> BobLazar quit (connection closed)
+2026-09-09T19:29:03Z #random   <HistServ> BobLazar quit (connection closed)
+2026-09-09T19:29:03Z #ufo      <HistServ> BobLazar quit (connection closed)
+2026-09-09T19:29:03Z #urbex    <HistServ> BobLazar quit (connection closed)
+2026-09-09T19:39:05Z #chat     <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:39:05Z #cyber    <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:39:05Z #gaming   <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:39:05Z #general  <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:39:05Z #help     <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:39:05Z #linux    <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:39:05Z #osint    <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:39:05Z #random   <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:39:05Z #ufo      <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:39:05Z #urbex    <HistServ> Ell1maCipher [account: Ell1maCipher] joined the channel
+2026-09-09T19:39:08Z #chat     <HistServ> Ell1maCipher quit (connection closed)
+2026-09-09T19:39:08Z #cyber    <HistServ> Ell1maCipher quit (connection closed)
+2026-09-09T19:39:08Z #gaming   <HistServ> Ell1maCipher quit (connection closed)
+2026-09-09T19:39:08Z #general  <HistServ> Ell1maCipher quit (connection closed)
+2026-09-09T19:39:08Z #help     <HistServ> Ell1maCipher quit (connection closed)
+2026-09-09T19:39:08Z #linux    <HistServ> Ell1maCipher quit (connection closed)
+2026-09-09T19:39:08Z #osint    <HistServ> Ell1maCipher quit (connection closed)
+2026-09-09T19:39:08Z #random   <HistServ> Ell1maCipher quit (connection closed)
+2026-09-09T19:39:08Z #ufo      <HistServ> Ell1maCipher quit (connection closed)
+2026-09-09T19:39:08Z #urbex    <HistServ> Ell1maCipher quit (connection closed)
+2026-09-09T19:47:05Z #chat     <HistServ> Cam_Code_90 [account: Cam_Code_90] joined the channel
+2026-09-09T19:47:05Z #cyber    <HistServ> Cam_Code_90 [account: Cam_Code_90] joined the channel
+2026-09-09T19:47:05Z #gaming   <HistServ> Cam_Code_90 [account: Cam_Code_90] joined the channel
+2026-09-09T19:47:05Z #general  <HistServ> Cam_Code_90 [account: Cam_Code_90] joined the channel
+2026-09-09T19:47:05Z #help     <HistServ> Cam_Code_90 [account: Cam_Code_90] joined the channel
+2026-09-09T19:47:05Z #linux    <HistServ> Cam_Code_90 [account: Cam_Code_90] joined the channel
+2026-09-09T19:47:05Z #osint    <HistServ> Cam_Code_90 [account: Cam_Code_90] joined the channel
+2026-09-09T19:47:05Z #random   <HistServ> Cam_Code_90 [account: Cam_Code_90] joined the channel
+2026-09-09T19:47:05Z #ufo      <HistServ> Cam_Code_90 [account: Cam_Code_90] joined the channel
+2026-09-09T19:47:05Z #urbex    <HistServ> Cam_Code_90 [account: Cam_Code_90] joined the channel
+2026-09-09T20:09:46Z #chat     <HistServ> Cam_Code_90 quit (connection closed)
+2026-09-09T20:09:46Z #cyber    <HistServ> Cam_Code_90 quit (connection closed)
+2026-09-09T20:09:46Z #gaming   <HistServ> Cam_Code_90 quit (connection closed)
+2026-09-09T20:09:46Z #general  <HistServ> Cam_Code_90 quit (connection closed)
+2026-09-09T20:09:46Z #help     <HistServ> Cam_Code_90 quit (connection closed)
+2026-09-09T20:09:46Z #linux    <HistServ> Cam_Code_90 quit (connection closed)
+2026-09-09T20:09:46Z #osint    <HistServ> Cam_Code_90 quit (connection closed)
+2026-09-09T20:09:46Z #random   <HistServ> Cam_Code_90 quit (connection closed)
+2026-09-09T20:09:46Z #ufo      <HistServ> Cam_Code_90 quit (connection closed)
+2026-09-09T20:09:46Z #urbex    <HistServ> Cam_Code_90 quit (connection closed)
+2026-09-10T20:41:14Z #chat     <HistServ> Crayon_eclaire joined the channel
+2026-09-10T20:41:14Z #cyber    <HistServ> Crayon_eclaire joined the channel
+2026-09-10T20:41:14Z #gaming   <HistServ> Crayon_eclaire joined the channel
+2026-09-10T20:41:14Z #general  <HistServ> Crayon_eclaire joined the channel
+2026-09-10T20:41:14Z #help     <HistServ> Crayon_eclaire joined the channel
+2026-09-10T20:41:14Z #linux    <HistServ> Crayon_eclaire joined the channel
+2026-09-10T20:41:14Z #osint    <HistServ> Crayon_eclaire joined the channel
+2026-09-10T20:41:14Z #random   <HistServ> Crayon_eclaire joined the channel
+2026-09-10T20:41:14Z #ufo      <HistServ> Crayon_eclaire joined the channel
+2026-09-10T20:41:14Z #urbex    <HistServ> Crayon_eclaire joined the channel
+2026-09-10T20:42:00Z #general  <HistServ> Crayon_eclaire left the channel ()
+2026-09-10T20:42:07Z #chat     <HistServ> Crayon_eclaire quit (connection closed)
+2026-09-10T20:42:07Z #cyber    <HistServ> Crayon_eclaire quit (connection closed)
+2026-09-10T20:42:07Z #gaming   <HistServ> Crayon_eclaire quit (connection closed)
+2026-09-10T20:42:07Z #help     <HistServ> Crayon_eclaire quit (connection closed)
+2026-09-10T20:42:07Z #linux    <HistServ> Crayon_eclaire quit (connection closed)
+2026-09-10T20:42:07Z #osint    <HistServ> Crayon_eclaire quit (connection closed)
+2026-09-10T20:42:07Z #random   <HistServ> Crayon_eclaire quit (connection closed)
+2026-09-10T20:42:07Z #ufo      <HistServ> Crayon_eclaire quit (connection closed)
+2026-09-10T20:42:07Z #urbex    <HistServ> Crayon_eclaire quit (connection closed)

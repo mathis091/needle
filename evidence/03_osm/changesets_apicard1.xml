@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="OpenStreetMap server" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+<changeset id="188388580" created_at="2026-09-01T20:37:48Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-09-01T20:37:48Z" min_lat="48.5838980" min_lon="7.7423744" max_lat="48.5838980" max_lon="7.7423744" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="13"/>
+  <tag k="comment" v="Added payment method"/>
+  <tag k="created_by" v="iD 2.42.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+</changeset>
+<changeset id="188328872" created_at="2026-08-31T20:24:26Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-08-31T20:24:27Z" min_lat="48.5801144" min_lon="7.7492917" max_lat="48.5801144" max_lon="7.7492917" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="12"/>
+  <tag k="comment" v="Added address &amp; opening hours"/>
+  <tag k="created_by" v="iD 2.42.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+  <tag k="source" v="local knowledge"/>
+</changeset>
+<changeset id="187744024" created_at="2026-08-20T13:26:15Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-08-20T13:26:15Z" min_lat="48.5798820" min_lon="7.7494708" max_lat="48.5798820" max_lon="7.7494708" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="11"/>
+  <tag k="comment" v="Added image field with panoramax view of the shop &amp; outdoor sitting info."/>
+  <tag k="created_by" v="iD 2.42.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+</changeset>
+<changeset id="187702442" created_at="2026-08-19T17:14:05Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-08-19T17:14:05Z" min_lat="48.5786352" min_lon="7.7449231" max_lat="48.5786352" max_lon="7.7449231" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="10"/>
+  <tag k="comment" v="Updated opening hours"/>
+  <tag k="created_by" v="iD 2.42.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+  <tag k="source" v="local knowledge"/>
+</changeset>
+<changeset id="187491221" created_at="2026-08-15T14:21:10Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-08-15T14:21:10Z" min_lat="48.5831499" min_lon="7.7545280" max_lat="48.5831499" max_lon="7.7545280" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="9"/>
+  <tag k="comment" v="Added image field with panoramax view of the shop"/>
+  <tag k="created_by" v="iD 2.41.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+</changeset>
+<changeset id="187489910" created_at="2026-08-15T13:51:54Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-08-15T13:51:54Z" min_lat="48.5848651" min_lon="7.7739472" max_lat="48.5848651" max_lon="7.7739472" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="8"/>
+  <tag k="comment" v="Updated opening hours"/>
+  <tag k="created_by" v="iD 2.41.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+  <tag k="source" v="local knowledge"/>
+</changeset>
+<changeset id="187131047" created_at="2026-08-08T12:12:53Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-08-08T12:12:54Z" min_lat="48.5788175" min_lon="7.7549181" max_lat="48.5788175" max_lon="7.7549181" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="7"/>
+  <tag k="comment" v="Replacement of Phantong by Purattu at the same address"/>
+  <tag k="created_by" v="iD 2.41.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+  <tag k="source" v="local knowledge"/>
+</changeset>
+<changeset id="186313007" created_at="2026-07-24T19:18:08Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-07-24T19:18:08Z" min_lat="48.5814131" min_lon="7.7570668" max_lat="48.5814131" max_lon="7.7570668" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="6"/>
+  <tag k="comment" v="Added opening hours"/>
+  <tag k="created_by" v="iD 2.41.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+  <tag k="source" v="local knowledge"/>
+</changeset>
+<changeset id="186109565" created_at="2026-07-21T11:15:12Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-07-21T11:15:12Z" min_lat="48.6418962" min_lon="7.7141283" max_lat="48.6418962" max_lon="7.7141283" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="5"/>
+  <tag k="comment" v="Added opening hours"/>
+  <tag k="created_by" v="iD 2.41.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="ideditor:walkthrough_progress" v="welcome;navigation"/>
+  <tag k="ideditor:walkthrough_started" v="yes"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+  <tag k="source" v="local knowledge"/>
+</changeset>
+<changeset id="186081863" created_at="2026-07-20T20:27:45Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-07-20T20:28:19Z" min_lat="48.5694126" min_lon="7.7536547" max_lat="48.5694126" max_lon="7.7536547" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="4"/>
+  <tag k="comment" v="Updated opening hours"/>
+  <tag k="created_by" v="iD 2.41.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="ideditor:walkthrough_progress" v="welcome;navigation"/>
+  <tag k="ideditor:walkthrough_started" v="yes"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+  <tag k="source" v="local knowledge"/>
+</changeset>
+<changeset id="186000879" created_at="2026-07-19T11:01:30Z" open="false" comments_count="0" changes_count="2" created_count="0" modified_count="2" deleted_count="0" closed_at="2026-07-19T11:01:30Z" min_lat="48.5848482" min_lon="7.7549241" max_lat="48.5870227" max_lon="7.7676594" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="3"/>
+  <tag k="comment" v="Updated opening hours"/>
+  <tag k="created_by" v="iD 2.41.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="ideditor:walkthrough_progress" v="welcome;navigation"/>
+  <tag k="ideditor:walkthrough_started" v="yes"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+  <tag k="source" v="local knowledge"/>
+</changeset>
+<changeset id="185968120" created_at="2026-07-18T16:56:01Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-07-18T16:56:01Z" min_lat="48.5843937" min_lon="7.7578392" max_lat="48.5843937" max_lon="7.7578392" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="2"/>
+  <tag k="comment" v="Updated opening hours and added payment methods"/>
+  <tag k="created_by" v="iD 2.41.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="ideditor:walkthrough_progress" v="welcome;navigation"/>
+  <tag k="ideditor:walkthrough_started" v="yes"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+  <tag k="source" v="local knowledge"/>
+</changeset>
+<changeset id="185929964" created_at="2026-07-17T21:39:47Z" open="false" comments_count="0" changes_count="1" created_count="0" modified_count="1" deleted_count="0" closed_at="2026-07-17T21:39:47Z" min_lat="48.5804453" min_lon="7.7568972" max_lat="48.5804453" max_lon="7.7568972" uid="24243936" user="apicard1">
+  <tag k="changesets_count" v="1"/>
+  <tag k="comment" v="Added phone number"/>
+  <tag k="created_by" v="iD 2.41.2"/>
+  <tag k="host" v="https://www.openstreetmap.org/edit"/>
+  <tag k="ideditor:walkthrough_progress" v="welcome;navigation"/>
+  <tag k="ideditor:walkthrough_started" v="yes"/>
+  <tag k="imagery_used" v="BD Ortho IGN"/>
+  <tag k="locale" v="en-US"/>
+  <tag k="source" v="local knowledge"/>
+</changeset>
+</osm>

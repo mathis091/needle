@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1305560 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="6400364590" visible="true" version="1" changeset="69144993" timestamp="2019-04-12T10:45:41Z" user="maelj" uid="6106305" lat="48.5804453" lon="7.7568972">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="name" v="Le Transsibérien"/>
+ </node>
+ <node id="6400364590" visible="true" version="2" changeset="81816929" timestamp="2020-03-05T10:09:02Z" user="Agathe Boeuf" uid="10860047" lat="48.5804453" lon="7.7568972">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="name" v="Le Transsibérien"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="3" changeset="92230593" timestamp="2020-10-09T10:42:44Z" user="VulpesVulpes68" uid="9034543" lat="48.5804453" lon="7.7568972">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Le Transsibérien"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="4" changeset="106493032" timestamp="2021-06-16T23:11:13Z" user="fnuttens" uid="2981184" lat="48.5804453" lon="7.7568972">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Le Transsibérien"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:00"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="5" changeset="106752221" timestamp="2021-06-22T06:11:12Z" user="fnuttens" uid="2981184" lat="48.5804453" lon="7.7568972">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="russian"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Le Transsibérien"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:00"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="6" changeset="108315735" timestamp="2021-07-20T11:44:48Z" user="fnuttens" uid="2981184" lat="48.5804453" lon="7.7568972">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="3"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Ruelle de la Bruche"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="russian"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Le Transsibérien"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:00"/>
+  <tag k="phone" v="+33 3 88 38 86 72"/>
+  <tag k="website" v="https://www.facebook.com/letranssiberien/"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="7" changeset="111193285" timestamp="2021-09-14T12:05:57Z" user="fnuttens" uid="2981184" lat="48.5804453" lon="7.7568972">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="3"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Ruelle de la Bruche"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="cuisine" v="russian"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Le Transsibérien"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:00"/>
+  <tag k="outdoor_seating" v="sidewalk"/>
+  <tag k="phone" v="+33 3 88 38 86 72"/>
+  <tag k="website" v="https://www.facebook.com/letranssiberien/"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="8" changeset="112450834" timestamp="2021-10-13T08:50:23Z" user="fnuttens" uid="2981184" lat="48.5804453" lon="7.7568972">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="3"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Ruelle de la Bruche"/>
+  <tag k="cuisine" v="russian"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Le Transsibérien"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:00"/>
+  <tag k="outdoor_seating" v="sidewalk"/>
+  <tag k="phone" v="+33 3 88 38 86 72"/>
+  <tag k="website" v="https://www.facebook.com/letranssiberien/"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="9" changeset="131434972" timestamp="2023-01-18T19:08:20Z" user="Kristjan ESPERANTO" uid="77904" lat="48.5804453" lon="7.7568972">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/letranssiberien/"/>
+  <tag k="contact:housenumber" v="3"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Ruelle de la Bruche"/>
+  <tag k="cuisine" v="russian"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Le Transsibérien"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:00"/>
+  <tag k="outdoor_seating" v="sidewalk"/>
+  <tag k="phone" v="+33 3 88 38 86 72"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="10" changeset="167796251" timestamp="2025-06-18T19:03:53Z" user="karr4s" uid="14668744" lat="48.5804453" lon="7.7568972">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:facebook" v="https://www.facebook.com/letranssiberien/"/>
+  <tag k="contact:housenumber" v="3"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Ruelle de la Bruche"/>
+  <tag k="cuisine" v="russian"/>
+  <tag k="diet:vegan" v="yes"/>
+  <tag k="diet:vegetarian" v="yes"/>
+  <tag k="name" v="Le Transsibérien"/>
+  <tag k="opening_hours" v="Mo-Fr 12:00-14:00, 19:00-22:00; Sa 19:00-22:00"/>
+  <tag k="outdoor_seating" v="sidewalk"/>
+  <tag k="phone" v="+33 3 88 38 86 72"/>
+  <tag k="ref:FR:SIRET" v="84322834700012"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="11" changeset="176900857" timestamp="2026-01-06T12:34:27Z" user="( ͠° ͟ʖ ͡°)" uid="3321961" lat="48.5804453" lon="7.7568972">
+  <tag k="addr:city" v="Strasbourg"/>
+  <tag k="addr:housenumber" v="3"/>
+  <tag k="addr:postcode" v="67000"/>
+  <tag k="addr:street" v="Ruelle de la Bruche"/>
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="cuisine" v="international"/>
+  <tag k="name" v="Les Opportunistes"/>
+  <tag k="opening_hours" v="Tu 18:00-22:30; We,Th 12:00-14:00,18:00-22:30; Fr 12:00-14:00,18:00-00:00; Sa 18:00-00:00"/>
+  <tag k="ref:FR:NAF" v="56.10A"/>
+  <tag k="ref:FR:SIREN" v="988737235"/>
+  <tag k="ref:FR:SIRET" v="98873723500024"/>
+  <tag k="website" v="https://lesopportunistes.fr/"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="12" changeset="181922009" timestamp="2026-04-28T06:05:49Z" user="Denis_Helfer" uid="22165" lat="48.5804453" lon="7.7568972">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="3"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Ruelle de la Bruche"/>
+  <tag k="cuisine" v="international"/>
+  <tag k="name" v="Les Opportunistes"/>
+  <tag k="opening_hours" v="Tu 18:00-22:30; We,Th 12:00-14:00,18:00-22:30; Fr 12:00-14:00,18:00-00:00; Sa 18:00-00:00"/>
+  <tag k="ref:FR:NAF" v="56.10A"/>
+  <tag k="ref:FR:SIREN" v="988737235"/>
+  <tag k="ref:FR:SIRET" v="98873723500024"/>
+  <tag k="website" v="https://lesopportunistes.fr/"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+ <node id="6400364590" visible="true" version="13" changeset="185929964" timestamp="2026-07-17T21:39:47Z" user="apicard1" uid="24243936" lat="48.5804453" lon="7.7568972">
+  <tag k="amenity" v="restaurant"/>
+  <tag k="contact:city" v="Strasbourg"/>
+  <tag k="contact:housenumber" v="3"/>
+  <tag k="contact:postcode" v="67000"/>
+  <tag k="contact:street" v="Ruelle de la Bruche"/>
+  <tag k="cuisine" v="international"/>
+  <tag k="name" v="Les Opportunistes"/>
+  <tag k="opening_hours" v="Tu 18:00-22:30; We,Th 12:00-14:00,18:00-22:30; Fr 12:00-14:00,18:00-00:00; Sa 18:00-00:00"/>
+  <tag k="phone" v="+33 6 59 76 65 18"/>
+  <tag k="ref:FR:NAF" v="56.10A"/>
+  <tag k="ref:FR:SIREN" v="988737235"/>
+  <tag k="ref:FR:SIRET" v="98873723500024"/>
+  <tag k="website" v="https://lesopportunistes.fr/"/>
+  <tag k="wheelchair" v="limited"/>
+ </node>
+</osm>

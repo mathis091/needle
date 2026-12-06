@@ -1,0 +1,150 @@
+78d0f61 2026-09-07 23:42:53 +0200 epitech <camlle.martin.90@gmail.com> | final version
+9a9ead3 2026-09-07 19:41:47 +0200 epitech <camlle.martin.90@gmail.com> | prepare test release
+b97358d 2026-09-07 12:58:16 +0200 epitech <camlle.martin.90@gmail.com> | finalize IRC server configuration
+728f814 2026-09-07 13:01:41 +0200 epitech <camlle.martin.90@gmail.com> | improve protocol compliance
+b0f2eca 2026-09-07 21:30:44 +0200 epitech <camlle.martin.90@gmail.com> | improve integration coverage
+ce9abd4 2026-09-07 14:21:53 +0200 epitech <camlle.martin.90@gmail.com> | test malformed input
+4d61f45 2026-09-06 22:47:15 +0200 epitech <camlle.martin.90@gmail.com> | test connection failures
+acc787b 2026-09-06 16:51:30 +0200 epitech <camlle.martin.90@gmail.com> | test nickname collisions
+8e24df7 2026-09-06 10:12:12 +0200 epitech <camlle.martin.90@gmail.com> | test account authentication
+398dabc 2026-09-06 13:37:31 +0200 epitech <camlle.martin.90@gmail.com> | test operator commands
+02280d1 2026-09-06 12:18:40 +0200 epitech <camlle.martin.90@gmail.com> | test secret channels
+6c6d734 2026-09-05 11:59:51 +0200 epitech <camlle.martin.90@gmail.com> | test private channels
+739587c 2026-09-05 19:06:53 +0200 epitech <camlle.martin.90@gmail.com> | add multi-client tests
+d371fcb 2026-09-05 18:19:33 +0200 epitech <camlle.martin.90@gmail.com> | add protocol integration tests
+76d1bf9 2026-09-05 19:02:58 +0200 epitech <camlle.martin.90@gmail.com> | add integration tests
+8585716 2026-09-05 15:39:43 +0200 epitech <camlle.martin.90@gmail.com> | update test cases
+842526b 2026-09-04 12:58:45 +0200 epitech <camlle.martin.90@gmail.com> | update examples
+17366f8 2026-09-04 17:53:27 +0200 epitech <camlle.martin.90@gmail.com> | update documentation
+9fb6bc3 2026-09-04 16:16:05 +0200 epitech <camlle.martin.90@gmail.com> | cleanup error handling
+e961552 2026-09-04 15:27:56 +0200 epitech <camlle.martin.90@gmail.com> | cleanup configuration
+de46c0d 2026-09-04 13:43:10 +0200 epitech <camlle.martin.90@gmail.com> | cleanup unused code
+84a5596 2026-09-03 08:51:34 +0200 epitech <camlle.martin.90@gmail.com> | refactor protocol parser
+d143abc 2026-09-03 08:42:41 +0200 epitech <camlle.martin.90@gmail.com> | refactor logging
+6073c2e 2026-09-03 10:27:09 +0200 epitech <camlle.martin.90@gmail.com> | refactor configuration
+8e13dea 2026-09-03 12:23:49 +0200 epitech <camlle.martin.90@gmail.com> | refactor authentication
+ad63331 2026-09-03 10:05:05 +0200 epitech <camlle.martin.90@gmail.com> | refactor channel management
+fb216d0 2026-09-02 10:53:34 +0200 epitech <camlle.martin.90@gmail.com> | refactor command handling
+1ac2085 2026-09-02 10:19:20 +0200 epitech <camlle.martin.90@gmail.com> | improve test coverage
+638594a 2026-09-02 18:55:05 +0200 epitech <camlle.martin.90@gmail.com> | improve session handling
+83b0aea 2026-09-02 12:35:19 +0200 epitech <camlle.martin.90@gmail.com> | improve configuration loading
+0484557 2026-09-02 13:25:40 +0200 epitech <camlle.martin.90@gmail.com> | improve error handling
+9bad9f3 2026-09-01 10:01:55 +0200 epitech <camlle.martin.90@gmail.com> | improve nickname lookup
+77826b3 2026-09-01 18:06:58 +0200 epitech <camlle.martin.90@gmail.com> | improve channel lookup
+63cebbd 2026-09-01 10:51:30 +0200 epitech <camlle.martin.90@gmail.com> | improve message routing
+959e5bf 2026-09-01 11:04:28 +0200 epitech <camlle.martin.90@gmail.com> | improve parser performance
+06214f9 2026-09-01 21:29:46 +0200 epitech <camlle.martin.90@gmail.com> | fix configuration validation
+d607e4c 2026-08-31 13:52:51 +0200 epitech <camlle.martin.90@gmail.com> | fix logging output
+a33b48e 2026-08-31 13:41:49 +0200 epitech <camlle.martin.90@gmail.com> | fix connection cleanup
+4a5f9f0 2026-08-31 16:25:17 +0200 epitech <camlle.martin.90@gmail.com> | fix malformed commands
+8579838 2026-08-31 18:19:32 +0200 epitech <camlle.martin.90@gmail.com> | fix permission checks
+55ce455 2026-08-31 20:44:52 +0200 epitech <camlle.martin.90@gmail.com> | fix authentication errors
+ce84306 2026-08-30 10:52:30 +0200 epitech <camlle.martin.90@gmail.com> | fix nickname validation
+c156745 2026-08-30 18:18:15 +0200 epitech <camlle.martin.90@gmail.com> | fix channel cleanup
+7ae0524 2026-08-30 21:38:34 +0200 epitech <camlle.martin.90@gmail.com> | fix topic handling
+ff25aa0 2026-08-30 13:39:01 +0200 epitech <camlle.martin.90@gmail.com> | fix NOTICE routing
+c385697 2026-08-30 16:14:22 +0200 epitech <camlle.martin.90@gmail.com> | fix PRIVMSG routing
+c653860 2026-08-29 08:17:39 +0200 epitech <camlle.martin.90@gmail.com> | fix QUIT handling
+e6637ef 2026-08-29 14:20:30 +0200 epitech <camlle.martin.90@gmail.com> | fix PART handling
+92f5c10 2026-08-29 21:11:03 +0200 epitech <camlle.martin.90@gmail.com> | fix JOIN handling
+6d40e05 2026-08-29 21:06:11 +0200 epitech <camlle.martin.90@gmail.com> | add configuration tests
+0497cbc 2026-08-29 16:53:25 +0200 epitech <camlle.martin.90@gmail.com> | add message tests
+ad24c0a 2026-08-28 13:32:23 +0200 epitech <camlle.martin.90@gmail.com> | add nickname tests
+53b54e4 2026-08-28 08:20:00 +0200 epitech <camlle.martin.90@gmail.com> | add permission tests
+4fae8c8 2026-08-28 08:51:29 +0200 epitech <camlle.martin.90@gmail.com> | add authentication tests
+ffbe58d 2026-08-28 15:05:17 +0200 epitech <camlle.martin.90@gmail.com> | add command tests
+9763cf3 2026-08-28 13:28:25 +0200 epitech <camlle.martin.90@gmail.com> | add channel tests
+3648f4d 2026-08-27 09:08:12 +0200 epitech <camlle.martin.90@gmail.com> | add parser tests
+2b53df0 2026-08-27 15:17:50 +0200 epitech <camlle.martin.90@gmail.com> | add connection tests
+f18e7ba 2026-08-27 11:13:33 +0200 epitech <camlle.martin.90@gmail.com> | add test framework
+6d1899c 2026-08-27 18:46:11 +0200 epitech <camlle.martin.90@gmail.com> | add protocol documentation
+e26bae6 2026-08-27 12:45:02 +0200 epitech <camlle.martin.90@gmail.com> | add client example
+e3e9c62 2026-08-26 16:22:51 +0200 epitech <camlle.martin.90@gmail.com> | add configuration example
+20aa6c1 2026-08-26 17:04:21 +0200 epitech <camlle.martin.90@gmail.com> | add installation instructions
+917ef05 2026-08-26 22:51:31 +0200 epitech <camlle.martin.90@gmail.com> | add development documentation
+b87b1ee 2026-08-26 10:16:33 +0200 epitech <camlle.martin.90@gmail.com> | document operator commands
+af8e657 2026-08-26 17:10:37 +0200 epitech <camlle.martin.90@gmail.com> | document channel commands
+9580795 2026-08-25 13:00:45 +0200 epitech <camlle.martin.90@gmail.com> | document server commands
+008c394 2026-08-25 16:38:32 +0200 epitech <camlle.martin.90@gmail.com> | document configuration options
+1149d02 2026-08-25 15:57:18 +0200 epitech <camlle.martin.90@gmail.com> | add environment configuration
+ca49785 2026-08-25 22:26:07 +0200 epitech <camlle.martin.90@gmail.com> | add default configuration
+eac77fd 2026-08-25 12:17:44 +0200 epitech <camlle.martin.90@gmail.com> | add configuration validation
+e0be1b3 2026-08-24 18:55:15 +0200 epitech <camlle.martin.90@gmail.com> | improve logging format
+152c10c 2026-08-24 09:20:23 +0200 epitech <camlle.martin.90@gmail.com> | add log rotation
+dbe6908 2026-08-24 18:46:28 +0200 epitech <camlle.martin.90@gmail.com> | add configurable log levels
+33ba0fb 2026-08-24 16:00:08 +0200 epitech <camlle.martin.90@gmail.com> | add error logging
+ec3a42e 2026-08-24 21:19:44 +0200 epitech <camlle.martin.90@gmail.com> | add channel logging
+118d0f2 2026-08-24 18:15:59 +0200 epitech <camlle.martin.90@gmail.com> | add command logging
+48823c1 2026-08-24 20:02:08 +0200 epitech <camlle.martin.90@gmail.com> | add connection logging
+a893064 2026-08-24 13:16:40 +0200 epitech <camlle.martin.90@gmail.com> | add server logging
+0155586 2026-08-24 14:33:25 +0200 epitech <camlle.martin.90@gmail.com> | add gitignore rules
+7d0a7c4 2026-08-24 08:52:53 +0200 epitech <camlle.martin.90@gmail.com> | remove accidentally committed environment file
+723e9cf 2026-08-24 13:55:58 +0200 epitech <camlle.martin.90@gmail.com> | fix IRC configuration
+d62f0e2 2026-08-24 11:04:16 +0200 epitech <camlle.martin.90@gmail.com> | add temporary environment configuration
+35114dd 2026-08-24 18:44:09 +0200 epitech <camlle.martin.90@gmail.com> | add IRC deployment config
+8335de1 2026-08-24 13:15:29 +0200 epitech <camlle.martin.90@gmail.com> | improve authentication flow
+b11e09c 2026-08-24 13:28:13 +0200 epitech <camlle.martin.90@gmail.com> | add session management
+c2a0741 2026-08-24 09:17:28 +0200 epitech <camlle.martin.90@gmail.com> | add authentication errors
+7bbff39 2026-08-24 19:49:17 +0200 epitech <camlle.martin.90@gmail.com> | add nickname ownership
+8a3d313 2026-08-24 20:41:12 +0200 epitech <camlle.martin.90@gmail.com> | add registered nickname support
+a3540bc 2026-08-24 11:10:15 +0200 epitech <camlle.martin.90@gmail.com> | add account logout
+f853f5b 2026-08-23 19:49:05 +0200 epitech <camlle.martin.90@gmail.com> | add password verification
+5051eab 2026-08-23 08:14:18 +0200 epitech <camlle.martin.90@gmail.com> | add account authentication
+adedad6 2026-08-23 21:39:06 +0200 epitech <camlle.martin.90@gmail.com> | add account registration
+03267c5 2026-08-23 16:17:18 +0200 epitech <camlle.martin.90@gmail.com> | add account structure
+fa3730f 2026-08-23 15:10:58 +0200 epitech <camlle.martin.90@gmail.com> | add persistent configuration
+8864c4b 2026-08-23 13:16:46 +0200 epitech <camlle.martin.90@gmail.com> | add operator removal
+5bc46d0 2026-08-23 12:16:28 +0200 epitech <camlle.martin.90@gmail.com> | add operator promotion
+8bc3808 2026-08-23 12:46:54 +0200 epitech <camlle.martin.90@gmail.com> | add channel ownership
+bf4840e 2026-08-22 12:37:02 +0200 epitech <camlle.martin.90@gmail.com> | improve channel cleanup
+cf17cab 2026-08-22 18:56:59 +0200 epitech <camlle.martin.90@gmail.com> | add duplicate channel handling
+22e0d35 2026-08-22 14:06:41 +0200 epitech <camlle.martin.90@gmail.com> | add nickname collision handling
+ec70318 2026-08-22 10:57:21 +0200 epitech <camlle.martin.90@gmail.com> | add maximum message length
+a65aa37 2026-08-22 16:07:51 +0200 epitech <camlle.martin.90@gmail.com> | handle malformed messages
+eaf3d41 2026-08-22 20:27:04 +0200 epitech <camlle.martin.90@gmail.com> | add IRC line parser
+fef5552 2026-08-21 12:16:47 +0200 epitech <camlle.martin.90@gmail.com> | improve protocol parsing
+3395137 2026-08-21 15:29:42 +0200 epitech <camlle.martin.90@gmail.com> | add command argument validation
+f8405a2 2026-08-21 11:50:32 +0200 epitech <camlle.martin.90@gmail.com> | add message validation
+1fc8042 2026-08-21 20:08:57 +0200 epitech <camlle.martin.90@gmail.com> | improve message routing
+0384be2 2026-08-21 10:55:29 +0200 epitech <camlle.martin.90@gmail.com> | add concurrent client handling
+9576eea 2026-08-21 12:29:24 +0200 epitech <camlle.martin.90@gmail.com> | improve client disconnect handling
+b6e7790 2026-08-21 12:04:31 +0200 epitech <camlle.martin.90@gmail.com> | improve connection cleanup
+e12aa28 2026-08-21 19:52:14 +0200 epitech <camlle.martin.90@gmail.com> | add exception handling
+d37dab7 2026-08-21 10:43:27 +0200 epitech <camlle.martin.90@gmail.com> | implement ban command
+629ea7f 2026-08-20 17:59:57 +0200 epitech <camlle.martin.90@gmail.com> | add ban management
+d303ab2 2026-08-20 13:51:15 +0200 epitech <camlle.martin.90@gmail.com> | add user modes
+1bdc812 2026-08-20 11:36:20 +0200 epitech <camlle.martin.90@gmail.com> | add channel modes
+ac6575a 2026-08-20 16:26:44 +0200 epitech <camlle.martin.90@gmail.com> | implement MODE command
+3ec87b5 2026-08-20 12:18:28 +0200 epitech <camlle.martin.90@gmail.com> | add operator permissions
+ff38d10 2026-08-20 20:01:12 +0200 epitech <camlle.martin.90@gmail.com> | implement KICK command
+a34e6b4 2026-08-20 09:18:25 +0200 epitech <camlle.martin.90@gmail.com> | implement INVITE command
+414b533 2026-08-20 21:03:43 +0200 epitech <camlle.martin.90@gmail.com> | add channel passwords
+7425ae8 2026-08-20 20:07:03 +0200 epitech <camlle.martin.90@gmail.com> | add secret channels
+576a0d6 2026-08-20 18:34:16 +0200 epitech <camlle.martin.90@gmail.com> | add private channels
+f07dbf3 2026-08-20 20:44:33 +0200 epitech <camlle.martin.90@gmail.com> | add channel membership
+fb2a556 2026-08-20 10:50:49 +0200 epitech <camlle.martin.90@gmail.com> | implement LIST command
+6ce01f5 2026-08-20 19:20:30 +0200 epitech <camlle.martin.90@gmail.com> | implement NAMES command
+a2c95a7 2026-08-19 13:42:49 +0200 epitech <camlle.martin.90@gmail.com> | implement TOPIC command
+68dfb87 2026-08-19 08:45:19 +0200 epitech <camlle.martin.90@gmail.com> | add channel topic
+30ae497 2026-08-19 13:13:13 +0200 epitech <camlle.martin.90@gmail.com> | add MOTD support
+c1a20b5 2026-08-19 13:27:01 +0200 epitech <camlle.martin.90@gmail.com> | add welcome message
+fcbad56 2026-08-19 11:32:34 +0200 epitech <camlle.martin.90@gmail.com> | add IRC response codes
+6c80fbe 2026-08-19 15:33:27 +0200 epitech <camlle.martin.90@gmail.com> | add command dispatcher
+04165aa 2026-08-19 09:59:04 +0200 epitech <camlle.martin.90@gmail.com> | implement PONG command
+90b1842 2026-08-19 21:09:39 +0200 epitech <camlle.martin.90@gmail.com> | implement PING command
+931e585 2026-08-19 22:35:13 +0200 epitech <camlle.martin.90@gmail.com> | implement NOTICE command
+c2d5847 2026-08-19 22:58:20 +0200 epitech <camlle.martin.90@gmail.com> | implement PRIVMSG command
+1ca7f8b 2026-08-19 08:00:15 +0200 epitech <camlle.martin.90@gmail.com> | implement QUIT command
+02c5db6 2026-08-19 20:58:41 +0200 epitech <camlle.martin.90@gmail.com> | implement PART command
+3b07d2b 2026-08-19 22:05:16 +0200 epitech <camlle.martin.90@gmail.com> | implement JOIN command
+6ec64f1 2026-08-19 21:06:51 +0200 epitech <camlle.martin.90@gmail.com> | add channel registry
+ba469e7 2026-08-18 18:55:12 +0200 epitech <camlle.martin.90@gmail.com> | add channel structure
+9f2e1ed 2026-08-18 11:23:41 +0200 epitech <camlle.martin.90@gmail.com> | add nickname validation
+40c8e48 2026-08-18 20:10:35 +0200 epitech <camlle.martin.90@gmail.com> | add nickname handling
+8aed0fd 2026-08-18 08:17:19 +0200 epitech <camlle.martin.90@gmail.com> | add connection validation
+f183d3a 2026-08-18 16:13:03 +0200 epitech <camlle.martin.90@gmail.com> | add client connection
+6952bb7 2026-08-18 08:49:49 +0200 epitech <camlle.martin.90@gmail.com> | add configuration parser
+14d3e58 2026-08-18 19:37:59 +0200 epitech <camlle.martin.90@gmail.com> | add server entrypoint
+fd6a069 2026-08-18 13:41:44 +0200 epitech <camlle.martin.90@gmail.com> | add IRC configuration
+18c9853 2026-08-18 17:18:08 +0200 epitech <camlle.martin.90@gmail.com> | init project structure
+5df312b 2026-09-07 23:35:25 +0200 Cam-Code-90 <camlle.martin.90@gmail.com> | Initial commit
